@@ -7,7 +7,7 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
 How far from home? I asked, as on
-I bent my steps—the watchman spake:
+I bent my steps—the watchman spake:⁠
 “The long, dark night is almost gone,
 The morning soon will break.
 Then weep no more, but speed thy flight,
@@ -17,7 +17,7 @@ In everlasting day.”
 
 {Verse 2}
 I asked the warrior on the field;
-This was his soul-inspiring song:
+This was his soul-inspiring song:⁠
 “With courage, bold, the sword I’ll wield,
 The battle is not long.
 Then weep no more, but well endure
@@ -27,7 +27,7 @@ When victory is won.”
 
 {Verse 3}
 I asked again; earth, sea, and sun
-Seemed, with one voice, to make reply:
+Seemed, with one voice, to make reply:⁠
 “Time’s wasting sands are nearly run,
 Eternity is nigh.
 Then weep no more—with warning tones,

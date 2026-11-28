@@ -7,7 +7,7 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
 Give to the winds your fears;
-In hope be undismayed:
+In hope be undismayed:⁠
 God hears your sighs and counts your tears,
 God shall lift up your head.
 

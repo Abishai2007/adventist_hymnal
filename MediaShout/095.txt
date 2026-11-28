@@ -9,7 +9,7 @@ PlayOrder: Verse 1,Verse 2,Verse 3
 Spring has now unwrapped the flowers,
 Day is fast reviving,
 Life in all her growing powers
-Towards the light is striving:
+Towards the light is striving:⁠
 Gone the iron touch of cold,
 Winter time and frost time,
 Seedlings, working through the mould,
@@ -19,7 +19,7 @@ Now make up for lost time.
 Herb and plant that winter long,
 Slumbered at their leisure,
 Now be stirring, green and strong,
-Find in growth their pleasure:
+Find in growth their pleasure:⁠
 All the world with beauty fills,
 Gold the green enhancing;
 Flowers make glee among the hills,
@@ -29,7 +29,7 @@ Set the meadows dancing.
 Through each wonder of fair days
 God Himself expresses;
 Beauty follows all His ways,
-As the world He blesses:
+As the world He blesses:⁠
 So, as He renews the earth,
 Artist without rival,
 In His grace of glad new birth

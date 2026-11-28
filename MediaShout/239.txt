@@ -6,7 +6,7 @@ Hymnal: Hymn 239
 PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
-Jesus, priceless treasure, Source of purest pleasure, Truest Friend to me:
+Jesus, priceless treasure, Source of purest pleasure, Truest Friend to me:⁠
 Ah! how long I’ve panted, And my heart has fainted, Thirsting, Lord, for Thee.
 Thine I am, O spotless Lamb, I will suffer naught to hide Thee,
 Nought I ask beside Thee.
@@ -14,7 +14,7 @@ Nought I ask beside Thee.
 {Verse 2}
 In Thine arm I rest me; Foes who would molest me Cannot reach me here;
 Though the earth be shaking, Every heart be quaking, Jesus calms my fear;
-Sin and hell in conflict fell With their bitter storms assail me:
+Sin and hell in conflict fell With their bitter storms assail me:⁠
 Jesus will not fail me.
 
 {Verse 3}

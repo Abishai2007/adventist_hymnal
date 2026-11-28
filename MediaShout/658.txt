@@ -7,7 +7,7 @@ PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
 Heav’nly Father, hear our prayer
-As we bow before You:
+As we bow before You:⁠
 Bless them in the life they share,
 Humbly we implore You.
 Be their guide in all endeavours,

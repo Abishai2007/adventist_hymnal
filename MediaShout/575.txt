@@ -6,7 +6,7 @@ Hymnal: Hymn 575
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 
 {Verse 1}
-Let your heart be broken For a world in need:
+Let your heart be broken For a world in need:⁠
 Feed the mouths that hunger, Soothe the wounds that bleed,
 Give the cup of water And the loaf of bread—
 Be the hands of Jesus, Serving in His stead.

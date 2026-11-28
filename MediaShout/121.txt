@@ -7,7 +7,7 @@ PlayOrder: Chorus,Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 
 {Chorus}
 Go, tell it on the mountain,
-Over the hills and everywhere:
+Over the hills and everywhere:⁠
 Go, tell it on the mountain
 That Jesus Christ is born!
 

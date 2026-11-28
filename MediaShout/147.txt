@@ -9,7 +9,7 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 Christ upon the mountain peak
 Stands alone in glory blazing;
 Let us, if we dare to speak,
-With the saints and angels praise Him:
+With the saints and angels praise Him:⁠
 
 {Chorus}
 Alleluia, Alleluia, Alleluia.
@@ -18,7 +18,7 @@ Alleluia, Alleluia, Alleluia.
 Trembling at His feet we saw
 Moses and Elijah speaking;
 All the prophets and the law
-Shout thro’ them their joyful greeting:
+Shout thro’ them their joyful greeting:⁠
 
 {Verse 3}
 Swift the cloud of glory came,
@@ -27,7 +27,7 @@ Jesus as His Son by name;
 Nations cry aloud in wonder!
 
 {Verse 4}
-This is God’s beloved Son:
+This is God’s beloved Son:⁠
 Law and prophets fade before Him;
 First and last, the only One,
 Let creation now adore Him.

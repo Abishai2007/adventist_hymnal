@@ -9,7 +9,7 @@ PlayOrder: Verse 1,Verse 2,Verse 3
 It came upon the midnight clear,
 That glorious song of old,
 From angels bending near the earth
-To touch their harps of gold:
+To touch their harps of gold:⁠
 
 “Peace on the earth, good will to men,
 From heaven’s all-gracious King;”

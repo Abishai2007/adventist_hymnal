@@ -6,7 +6,7 @@ Hymnal: Hymn 47
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-God, who made the earth and heaven, Darkness and light:
+God, who made the earth and heaven, Darkness and light:⁠
 You the day for work have given, For rest the night.
 May Your angel guards defend us,
 Slumber sweet Your mercy send us,
@@ -30,7 +30,7 @@ But to reign in glory take us With You on high.
 
 {Verse 4}
 Holy Father, throned in heaven, All holy Son,
-Holy Spirit, freely given, Blest Three in One:
+Holy Spirit, freely given, Blest Three in One:⁠
 Grant us grace, we now implore You,
 Till we lay our crowns before You
 And in worthier strains adore You While ages run.

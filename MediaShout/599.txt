@@ -6,9 +6,9 @@ Hymnal: Hymn 599
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-Rejoice, rejoice, believers, And let your lights appear:
+Rejoice, rejoice, believers, And let your lights appear:⁠
 The evening is advancing, And darker night is near.
-The Bridegroom is arising And soon He draweth nigh:
+The Bridegroom is arising And soon He draweth nigh:⁠
 Up, pray and watch and wrestle, At midnight comes the cry.
 
 {Verse 2}

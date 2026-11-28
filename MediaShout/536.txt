@@ -9,7 +9,7 @@ PlayOrder: Verse 1,Verse 2,Verse 3
 God, who stretched the spangled heavens
 Infinite in time and place,
 Flung the suns in burning radiance
-Through the silent fields of space:
+Through the silent fields of space:⁠
 We, Your children in Your likeness,
 Share inventive powers with You;
 Great Creator, still creating,
@@ -27,7 +27,7 @@ Or our most triumphant hour.
 
 {Verse 3}
 As each far horizon beckons,
-May it challenge us anew:
+May it challenge us anew:⁠
 Children of creative purpose,
 Serving others, honouring You.
 May our dreams prove rich with promise;

@@ -9,7 +9,7 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 Rejoice, the Lord is King!
 Your Lord and King adore!
 Rejoice, give thanks,
-and sing, And triumph evermore:
+and sing, And triumph evermore:⁠
 
 Lift up your heart,
 lift up your voice!
@@ -19,7 +19,7 @@ Rejoice, again I say, rejoice!
 Jesus, the Saviour, reigns,
 The God of truth and love;
 When He had purged our stains,
-He took His seat above:
+He took His seat above:⁠
 
 Lift up your heart,
 lift up your voice!
@@ -29,7 +29,7 @@ Rejoice, again I say, rejoice!
 His kingdom cannot fail,
 He rules o’er earth and heaven;
 The keys of death and grave
-Are to our Jesus given:
+Are to our Jesus given:⁠
 
 Lift up your heart,
 lift up your voice!
@@ -39,7 +39,7 @@ Rejoice, again I say, rejoice!
 Rejoice, in glorious hope!
 Our Lord the judge shall come,
 And take His servants up
-To their eternal home:
+To their eternal home:⁠
 
 Lift up your heart,
 lift up your voice!
