@@ -2,7 +2,7 @@ Title: Wake, Awake for the Night Is Flying
 Author: 
 Copyright: © Public Domain
 CCLI:
-Hymnal: Hymn
+Hymnal: Hymn 210
 PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
