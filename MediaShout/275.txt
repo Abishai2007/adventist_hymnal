@@ -8,7 +8,7 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 {Verse 1}
 O God of light, Your Word, a lamp unfailing,
 Shall pierce the darkness of our earthbound way
-And show Your grace,
+And show your grace,
 Your plan for us unveiling,
 And guide our footsteps to the perfect day.
 
@@ -16,7 +16,7 @@ And guide our footsteps to the perfect day.
 From days of old, through blind and willful ages,
 Though we rebelled, You gently sought again,
 And spoke through saints,
-Apostles, prophets, sages,
+apostles, prophets, sages,
 Who wrote with eager or reluctant pen.
 
 {Verse 3}
@@ -27,6 +27,6 @@ See Your compassion in the Saviour’s face.
 
 {Verse 4}
 To all the world Your summons You are sending,
-Through all the earth, to ever land and race,
+Through all the earth, to every land and race,
 That myriad tongues, in one great anthem blending,
 May praise and celebrate Your gift of grace.

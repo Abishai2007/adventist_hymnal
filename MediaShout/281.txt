@@ -6,9 +6,9 @@ Hymnal: Hymn 281
 PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
-I gave my life for thee,
+I gave My life for thee,
 My precious blood I shed,
-That thou might’st ransom be,
+That thou might’st ransomed be,
 And quickened from the dead;
 I gave, I gave My life for thee,
 What hast thou given for Me?
@@ -16,7 +16,7 @@ I gave, I gave My life for thee,
 What hast thou given for Me?
 
 {Verse 2}
-My Fathers house of light,
+My Father’s house of light,
 My glory circled throne,
 I left for earthly night,
 For wanderings sad and lone;
@@ -27,7 +27,7 @@ Hast thou left aught for Me?
 
 {Verse 3}
 I suffered much for thee,
-more than thy tongue can tell,
+More than thy tongue can tell,
 Of bitterest agony,
 To rescue thee from hell;
 I’ve borne, I’ve borne it all for thee,

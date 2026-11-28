@@ -6,25 +6,25 @@ Hymnal: Hymn 285
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-Jesus calls us o’er the tumult
-of our life’s wild, restless sea;
-day by day his sweet voice soundeth,
-saying, “Christian, follow me!”
+Jesus calls us; o’er the tumult
+Of our life’s wild, restless sea,
+Day by day His sweet voice soundeth,
+Saying, “Christian, follow Me.”
 
 {Verse 2}
 Jesus calls us from the worship
-of the vain world’s golden store,
-from each idol that would keep us,
-saying, “Christian, love me more!”
+Of the vain world’s golden store,
+From each idol that would keep us,
+Saying, “Christian, love Me more.”
 
 {Verse 3}
 In our joys and in our sorrows,
-days of toil and hours of ease,
-still he calls, in cares and pleasures,
-“Christian, love me more than these!”
+Days of toil and hours of ease,
+Still He calls, in cares and pleasures,
+“Christian, love Me more than these.”
 
 {Verse 4}
-Jesus calls us! By thy mercies,
-Saviour, may we hear thy call,
-give our hearts to thine obedience,
-serve and love thee best of all.
+Jesus calls us! By Thy mercies,
+Saviour, may we hear Thy call,
+Give our hearts to Thy obedience,
+Serve and love Thee best of all.

@@ -6,7 +6,7 @@ Hymnal: Hymn 288
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-I am going to Calvary,
+I am going to Calvary.
 Would you like to come with Me
 All the way and back again?
 You must follow the Leader then.
@@ -17,14 +17,14 @@ All the way and back again,
 You must follow the Leader.
 
 {Verse 2}
-If I want a thorny crown,
-If the soldiers knock me down
+If I wear a thorny crown,
+If the soldiers knock Me down
 Can I really be a king?
 Love will answer everything
 
 If you follow the Leader,
 If you follow the Leader,
-Love will answer everything,
+Love will answer everything
 If you follow the Leader.
 
 {Verse 3}
@@ -36,7 +36,7 @@ You will learn to carry it too
 When you follow the Leader,
 When you follow the Leader,
 You will learn to carry it too
-When you follow the Leader.
+If you follow the Leader.
 
 {Verse 4}
 I am going to stretch My hands,
@@ -45,6 +45,6 @@ Can I really be a king?
 Love’s the lord of everything,
 
 When you follow the Leader,
-When you follow the Leader
-Love’s the lord of everything,
+When you follow the Leader,
+Love’s the lord of everything
 When you follow the Leader.

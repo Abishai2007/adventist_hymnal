@@ -6,8 +6,8 @@ Hymnal: Hymn 252
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 
 {Verse 1}
-Come, let us sing the song of songs-
-The angels first began the strain-
+Come, let us sing the song of songs—
+The angels first began the strain—
 The homage which to Christ belongs:
 “Worthy the Lamb, for He was slain!”
 
