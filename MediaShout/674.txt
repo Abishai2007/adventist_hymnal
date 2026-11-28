@@ -3,12 +3,28 @@ Author:
 Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 674
-PlayOrder: Verse 1
+PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
 Shalom, my friends,
 shalom, my friends,
-shalom, shalom.
+Shalom, shalom.
+May peace be with you,
+God’s peace be with you.
+Shalom, shalom.
+
+{Verse 2}
+May blessings attend you,
+angels defend you,
+Shalom, shalom.
+God’s mercies befriend you
+unto the end.
+Shalom, shalom.
+
+{Verse 3}
 Till we meet again,
 till we meet again,
-shalom, shalom.
+Shalom, shalom.
+May God be with you,
+His peace be with you.
+Shalom, shalom.

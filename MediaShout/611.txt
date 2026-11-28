@@ -7,7 +7,7 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
 Awake, my soul! stretch every nerve,
-And press with vigor on;
+And press with vigour on;
 A heavenly race demands thy zeal,
 And an immortal crown.
 

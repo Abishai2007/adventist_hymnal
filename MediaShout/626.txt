@@ -7,7 +7,7 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 
 {Verse 1}
 Let us sing a song that will cheer us by the way,
-In a little while we’re going home.
+In a little while we’re going home;
 For the night will end in the everlasting day,
 In a little while we’re going home.
 
@@ -19,13 +19,13 @@ In a little while we’re going home.
 
 {Verse 2}
 We will do the work that our hands may find to do,
-In a little while we’re going home.
+In a little while we’re going home;
 And the grace of God will our daily strength renew,
 In a little while we’re going home.
 
 {Verse 3}
 We will smooth the path for some weary, wayworn feet,
-In a little while we’re going home.
+In a little while we’re going home;
 And may loving hearts spread around an influence sweet!
 In a little while we’re going home.
 

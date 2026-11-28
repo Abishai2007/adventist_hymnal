@@ -6,29 +6,29 @@ Hymnal: Hymn 612
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 
 {Verse 1}
-Onward, Christian soldiers, marching as to war,
-with the cross of Jesus going on before.
-Christ, the royal Master, leads against the foe;
-forward into battle see his banners go!
+Onward, Christian soldiers! Marching as to war,
+With the cross of Jesus Going on before.
+Christ the royal Master, Leads against the foe;
+Forward into battle, See, His banners go!
 
 {Chorus}
-Onward, Christian soldiers, marching as to war,
-with the cross of Jesus going on before.
+Onward, Christian soldiers! Marching as to war,
+With the cross of Jesus Going on before.
 
 {Verse 2}
-Like a mighty army moves the church of God;
-brothers, we are treading where the saints have trod.
-We are not divided, all one body we,
-one in hope and doctrine, one in charity.
+Like a mighty army Moves the church of God;
+Christians, we are treading Where the saints have trod;
+We are not divided, All one body we,
+One in hope and doctrine, One in charity.
 
 {Verse 3}
-Crowns and thrones my perish, kingdoms rise and wane,
-but the church of Jesus constant will remain.
-Gates of hell can never ’gainst that church prevail;
-we have Christ’s own promise, and that cannot fail.
+Crowns and thrones have perished, Kingdoms rise and wane,
+But the church of Jesus Constant will remain.
+Gates of hell can never ’Gainst that church prevail;
+We have Christ’s own promise, That can never fail.
 
 {Verse 4}
-Onward then, ye people, join our happy throng,
-blend with ours your voices in the triumph song.
-Glory, laud, and honour unto Christ the King,
-this through countless ages men and angels sing.
+Onward, then, ye people! Join our happy throng,
+Blend with ours your voices In the triumph song;
+Glory, praise, and honour Unto Christ the King,
+This through countless ages Men and angels sing.

@@ -6,10 +6,10 @@ Hymnal: Hymn 664
 PlayOrder: Verse 1
 
 {Verse 1}
-A-men,
-A-men,
-A—men,
-A—–men,
-A—–men,
-A—–men,
-A-men.
+Amen,
+Amen,
+Amen,
+Amen,
+Amen,
+Amen,
+Amen.

@@ -6,12 +6,16 @@ Hymnal: Hymn 669
 PlayOrder: Verse 1
 
 {Verse 1}
-The Lord bless you and keep you,
-the Lord life His countenance upon you,
-and give you peace;
+The Lord bless you and keep you;
+The Lord lift His countenance upon you,
+(and give you peace,)
+and give you peace, and give you peace;
+(and give you peace;) (the Lord make His)
 
-the Lord make His face to shine upon you,
+The Lord make His face to shine upon you,
 and be gracious unto you,
+(and be gracious,)
 be gracious,
-the Lord be gracious unto you.
+(and be)
+The Lord be gracious, gracious unto you.
 Amen.

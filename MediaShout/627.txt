@@ -6,14 +6,14 @@ Hymnal: Hymn 627
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-We are climbing Jacob’s ladder,
-We are climbing Jacob’s ladder,
+We are climbing Jacob’s ladder.
+We are climbing Jacob’s ladder.
 We are climbing Jacob’s ladder,
 Soldiers of the cross.
 
 {Verse 2}
-Every round goes higher, higher,
-Every round goes higher, higher,
+Every round goes higher, higher.
+Every round goes higher, higher.
 Every round goes higher, higher,
 Soldiers of the cross.
 
@@ -24,7 +24,7 @@ Sinner, do you love my Jesus?
 Soldiers of the cross.
 
 {Verse 4}
-If you love him, why not serve him?
-If you love him, why not serve him?
-If you love him, why not serve him?
+If you love Him, why not serve Him?
+If you love Him, why not serve Him?
+If you love Him, why not serve Him?
 Soldiers of the cross.

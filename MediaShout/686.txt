@@ -6,8 +6,8 @@ Hymnal: Hymn 686
 PlayOrder: Verse 1
 
 {Verse 1}
-Bless thou the gifts our hands have brought;
-bless thou the work our hearts have planned.
+Bless Thou the gifts our hands have brought;
+Bless Thou the work our hearts have planned;
 Ours is the faith, the will, the thought;
-the rest, O God, is in thy hand.
+The rest, O God, is in Thy hand.
 Amen.

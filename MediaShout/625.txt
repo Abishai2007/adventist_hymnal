@@ -8,20 +8,20 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 {Verse 1}
 I’m pressing on the upward way,
 New heights I’m gaining every day;
-Still praying as I’m onward bound,
+Still praying as I onward bound,
 “Lord, plant my feet on higher ground.”
 
 {Chorus}
-Lord, lift me up and let me stand,
-By faith, on Heaven’s table land,
+Lord, lift me up, and I shall stand
+By faith, on heaven’s tableland;
 A higher plane than I have found;
 Lord, plant my feet on higher ground.
 
 {Verse 2}
 My heart has no desire to stay
 Where doubts arise and fears dismay;
-Though some may dwell where those abound,
-My prayer, my aim, is higher ground.
+Though some may dwell where these abound,
+My prayer, my aim is higher ground.
 
 {Verse 3}
 I want to live above the world,
@@ -30,7 +30,7 @@ For faith has caught the joyful sound,
 The song of saints on higher ground.
 
 {Verse 4}
-I want to scale the utmost height
+I want to scale the utmost height,
 And catch a gleam of glory bright;
-But still I’ll pray till Heav’n I’ve found,
-“Lord, plant my feet on higher ground.”
+But still I’ll pray till heaven I’ve found,
+“Lord, lead me on to higher ground.”

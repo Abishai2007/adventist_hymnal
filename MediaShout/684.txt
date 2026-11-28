@@ -6,7 +6,7 @@ Hymnal: Hymn 684
 PlayOrder: Verse 1
 
 {Verse 1}
-Hear Our Prayer, O Lord,
+Hear our prayer, O Lord,
 Hear our prayer, O Lord;
 Incline Thine ear to us,
 And grant us Thy peace.

@@ -6,14 +6,14 @@ Hymnal: Hymn 642
 PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
-We praise Thee with our minds, O Lord
-Kept sharp think Thy thought;
+We praise Thee with our minds, O Lord,
+Kept sharp to think Thy thought;
 Come, Holy Ghost with grace outpoured,
 To teach what Christ hath taught.
 
 In all our learning may we seek
 That wisdom from above
-Which comes to all: the brave, the meek
+Which comes to all: the brave, the meek,
 Who ask in faith and love.
 
 {Verse 2}
@@ -28,7 +28,7 @@ For Thou alone hast paid the price
 To bring salvation free.
 
 {Verse 3}
-We praise Thee in our hearts, O king,
+We praise Thee in our hearts, O King,
 Kept pure to know Thy ways;
 And raise to Thee a hymn to sing
 Eternally Thy praise.

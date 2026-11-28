@@ -7,8 +7,8 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
 Come, all Christians, be committed
-To the service of the lord;
-Make your lives for him more fitted,
+To the service of the Lord;
+Make your lives for Him more fitted,
 Tune your hearts with one accord.
 Come into His courts with gladness,
 Each his sacred vows renew,
@@ -28,7 +28,7 @@ And with joy His praises sing.
 {Verse 3}
 God’s command to love each other
 Is required of every one;
-Showing mercy to one another
+Showing mercy to another
 Mirrors His redemptive plan.
 In compassion He has given
 Of His love that is divine;
@@ -37,7 +37,7 @@ Joy and peace are fully thine.
 
 {Verse 4}
 Come in praise and adoration,
-All who in Christ’s name believe;
+All who on Christ’s name believe;
 Worship Him with consecration,
 Grace and love you will receive.
 For His grace give Him the glory,

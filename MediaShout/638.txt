@@ -6,7 +6,7 @@ Hymnal: Hymn 638
 PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
-wise may bring their learning,
+The wise may bring their learning,
 The rich may bring their wealth,
 And some may bring their greatness,
 And some their strength and health:
@@ -20,7 +20,7 @@ We’ll bring Him hearts that love Him,
 We’ll bring Him thankful praise,
 And young souls meekly striving
 To follow in His ways:
-And these be the treasures
+And these shall be the treasures
 We offer to the King,
 And these are gifts that ever
 The poorest child may bring.
@@ -32,5 +32,5 @@ We’ll try our best to please Him
 At home, at school, at play:
 And better are these treasures
 To offer to the King
-Than richest gift without them:
+Than richest gifts without them:
 Yet these a child may bring.

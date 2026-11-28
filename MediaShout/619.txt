@@ -6,31 +6,31 @@ Hymnal: Hymn 619
 PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
-Lead on, O King eternal,
-the day of march has come;
-henceforth in fields of conquest
-thy tents shall be our home.
+Lead on, O King Eternal,
+The day of march has come;
+Henceforth in fields of conquest
+Thy tents shall be our home;
 Through days of preparation
-thy grace has made us strong;
-and now, O King eternal,
-we lift our battle song.
+Thy grace has made us strong,
+And now, O King Eternal,
+We lift our battle song.
 
 {Verse 2}
-Lead on, O King eternal,
-till sin’s fierce war shall cease,
-and holiness shall whisper
-the sweet amen of peace.
-For not with swords loud clashing,
-nor roll of stirring drums;
-with deeds of love and mercy
-the heavenly kingdom comes.
+Lead on, O King Eternal,
+Till sin’s fierce war shall cease,
+And holiness shall whisper
+The sweet Amen of peace;
+For not with swords, loud clashing,
+Nor roll of stirring drums,
+With deeds of love and mercy,
+The heavenly kingdom comes.
 
 {Verse 3}
-Lead on, O King eternal,
-we follow, not with fears,
-for gladness breaks like morning
-where’er thy face appears.
-Thy cross is lifted o’er us,
-we journey in its light;
-the crown awaits the conquest;
-lead on, O God of might.
+Lead on, O King Eternal,
+We follow, not with fears,
+For gladness breaks like morning
+Where’er Thy face appears;
+Thy cross is lifted o’er us;
+We journey in its light;
+The crown awaits the conquest;
+Lead on, O God of might.

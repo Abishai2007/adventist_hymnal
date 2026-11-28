@@ -8,7 +8,7 @@ PlayOrder: Verse 1,Verse 2,Verse 3
 {Verse 1}
 Holy Spirit, hear us;
 Help us while we sing;
-Breath into the music
+Breathe into the music
 Of the praise we bring.
 
 {Verse 2}
@@ -20,5 +20,5 @@ What we ought to say.
 {Verse 3}
 Holy Spirit, shine Thou
 On the Book we read;
-Gild it’s holy pages
+Gild its holy pages
 With the light we need.

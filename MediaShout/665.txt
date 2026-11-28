@@ -6,6 +6,6 @@ Hymnal: Hymn 665
 PlayOrder: Verse 1
 
 {Verse 1}
-All things come of thee, O Lord;
-and of thine own have we given thee.
+All things come of Thee, O Lord;
+And of Thine own have we given Thee.
 Amen.
