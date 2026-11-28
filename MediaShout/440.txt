@@ -3,27 +3,23 @@ Author:
 Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 440
-PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
+PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
 How cheering is the Christian’s hope,
 While toiling here below!
-It bouys us up while this passing through
+It buoys us up while passing through
 This wilderness of woe,
-
-{Verse 2}
-It bouys us up while this passing through
-This wilderness of woe,
-It bouys us up while passing through
+It buoys us up while passing through
 This wilderness of woe.
 
-{Verse 3}
+{Verse 2}
 It points us to a land of rest,
 Where saints with Christ will reign;
 Where we shall meet the loved of earth,
 And never part again.
 
-{Verse 4}
+{Verse 3}
 Fly, lingering moments, fly, O, fly,
 Dear Saviour, quickly come!
 We long to see Thee as Thou art,

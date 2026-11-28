@@ -3,7 +3,7 @@ Author:
 Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 409
-PlayOrder: Verse 1,Verse 2,Verse 2,Verse 4
+PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
 Jesus invites His saints
@@ -17,10 +17,10 @@ As emblems of Thy death;
 Lord, raise our souls above the sign,
 To feast on Thee by faith.
 
-{Verse 2}
+{Verse 3}
 Faith eats the bread of life,
 And drinks the living wine;
-It looks beyond this scene of strife
+It looks beyond this scene of strife—
 Unites us to the Vine.
 
 {Verse 4}

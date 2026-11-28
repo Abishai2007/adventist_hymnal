@@ -3,7 +3,7 @@ Author:
 Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 464
-PlayOrder: Verse 1,Verse 2
+PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
 When I can read my title clear
@@ -24,3 +24,13 @@ And face a frowning world,
 And face a frowning world,
 Then I can smile at Satan’s rage,
 And face a frowning world.
+
+{Verse 3}
+Let cares like a wild deluge come,
+And storms of sorrow fall!
+May I but safely reach my home,
+My God, my heav’n, my all;
+My God, my heav’n, my all,
+My God, my heav’n, my all,
+May I but safely reach my home,
+My God, my heav’n, my all.

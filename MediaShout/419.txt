@@ -9,7 +9,7 @@ PlayOrder: Verse 1,Verse 2,Verse 3
 Soon shall the trump of God
 Give out the welcome sound,
 That shakes death’s silent chamber walls,
-And breaks the turf sealed ground.
+And breaks the turf-sealed ground.
 
 {Verse 2}
 You dwellers in the dust,
@@ -20,5 +20,5 @@ But bright shall be your spring.
 {Verse 3}
 ’Twas sown in weakness here;
 ’Twill then be raised in power;
-That which was sown in earthly seed
+That which was sown an earthly seed
 Shall rise a heav’nly flower.

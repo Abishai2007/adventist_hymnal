@@ -7,7 +7,7 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 
 {Verse 1}
 Be silent, be silent, A whisper is heard;
-Be silent, and listen, Oh treasure each word.
+Be silent, and listen, Oh, treasure each word.
 
 {Chorus}
 Tread softly, tread softly, The Master is here;

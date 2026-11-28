@@ -7,7 +7,7 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 
 {Verse 1}
 In the land of fadeless day
-Lies “the city four-square;”
+Lies “the city foursquare;”
 It shall never pass away,
 And there is “no night there.”
 
@@ -19,18 +19,18 @@ For there is “no night there.”
 
 {Verse 2}
 All the gates of pearl are made,
-In “the city four-square;”
+In “the city foursquare;”
 All the streets with gold are laid,
 And there is “no night there.”
 
 {Verse 3}
 And the gates shall never close
-To “the city four-square;”
+To “the city foursquare;”
 There life’s crystal river flows,
 And there is “no night there.”
 
 {Verse 4}
 There they need no sunshine bright,
-In “that city four-square;”
+In “that city foursquare,”
 For the Lamb is all the light,
 And there is “no night there.”

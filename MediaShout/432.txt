@@ -6,31 +6,31 @@ Hymnal: Hymn 432
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 
 {Verse 1}
-Shall we gather at the river,
-where bright angel feet have trod,
-with its crystal tide forever
-flowing by the throne of God?
+Shall we gather at the river
+Where bright angel feet have trod,
+With its crystal tide forever
+Flowing by the throne of God?
 
 {Chorus}
 Yes, we’ll gather at the river,
-the beautiful, the beautiful river;
-gather with the saints at the river
-that flows by the throne of God.
+The beautiful, the beautiful river;
+Gather with the saints at the river
+That flows by the throne of God.
 
 {Verse 2}
 On the margin of the river,
-washing up its silver spray,
-we will walk and worship ever,
-all the happy golden day.
+Washing up its silver spray,
+We will walk and worship ever,
+All the happy golden day.
 
 {Verse 3}
 Ere we reach the shining river,
-lay we every burden down;
-grace our spirits will deliver,
-and provide a robe and crown.
+Lay we every burden down;
+Grace our spirits will deliver,
+And provide a robe and crown.
 
 {Verse 4}
 Soon we’ll reach the shining river,
-soon our pilgrimage will cease;
-soon our happy hearts will quiver
-with the melody of peace.
+Soon our pilgrimage will cease,
+Soon our happy hearts will quiver
+With the melody of peace.

@@ -6,31 +6,33 @@ Hymnal: Hymn 474
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 
 {Verse 1}
-Take the Name of Jesus with you,
-Child of sorrow and of woe,
-It will joy and comfort give you;
-Take it then, where’er you go.
+Take the name of Jesus with you,
+Child of sorrow and of woe;
+It will joy and comfort give you,
+Take it, then, where’er you go.
 
 {Chorus}
-Precious Name, O how sweet!
-Hope of earth and joy of Heav’n.
-Precious Name, O how sweet!
-Hope of earth and joy of Heav’n.
+Precious name, O how sweet!
+(Precious name, O how sweet!)
+Hope of earth and joy of heaven;
+Precious name, O how sweet!
+(Precious name, O how sweet, how sweet!)
+Hope of earth and joy of heaven.
 
 {Verse 2}
-Take the Name of Jesus ever,
+Take the name of Jesus ever,
 As a shield from every snare;
 If temptations round you gather,
-Breathe that holy Name in prayer.
+Breathe that holy name in prayer.
 
 {Verse 3}
-O the precious Name of Jesus!
+O the precious name of Jesus!
 How it thrills our souls with joy,
 When His loving arms receive us,
 And His songs our tongues employ!
 
 {Verse 4}
-At the Name of Jesus bowing,
+At the name of Jesus bowing,
 Falling prostrate at His feet,
-King of kings in heav’n we’ll crown Him,
+King of kings in heaven we’ll crown Him,
 When our journey is complete.

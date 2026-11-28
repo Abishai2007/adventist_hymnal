@@ -6,14 +6,14 @@ Hymnal: Hymn 402
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-By Christ redeemed, In Christ restored,
+By Christ redeemed, in Christ restored,
 We keep the memory adored,
 And show the death of our dear Lord,
 Until He come.
 
 {Verse 2}
-His broken body in our stead is here,
-In his memorial bread;
+His broken body in our stead Is here,
+in this memorial bread;
 And so our feeble love is fed,
 Until He come.
 
@@ -25,6 +25,6 @@ Until He come.
 
 {Verse 4}
 And thus that dark betrayal night,
-With the last advent we unite
+With the last advent we unite—
 The shame, the glory, by this rite,
 Until He come.
