@@ -6,19 +6,19 @@ Hymnal: Hymn 572
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 
 {Verse 1}
-Give of your best to the master,
+Give of your best to the Master,
 Give of the strength of your youth;
-Throw your soul’s fresh, glowing ardor
+Throw your soul’s fresh, glowing ardour
 Into the battle for truth.
-Jesus has set the example –
+Jesus has set the example—
 Dauntless was He, young and brave;
 Give Him your loyal devotion,
 Give Him the best that you have.
 
 {Chorus}
-Give of your best to the master,
+Give of your best to the Master,
 Give of the strength of your youth;
-Clad in salvation’s full armor,
+Clad in salvation’s full armour,
 Join in the battle for truth.
 
 {Verse 2}
@@ -26,7 +26,7 @@ Give of your best to the Master,
 Give Him first place in your heart;
 Give Him first place in your service,
 Consecrate every part.
-Give, and to you shall be given –
+Give, and to you shall be given—
 God His beloved Son gave;
 Gratefully seeking to serve Him,
 Give Him the best that you have.
@@ -35,7 +35,7 @@ Give Him the best that you have.
 Give of your best to the Master,
 Naught else is worthy His love;
 He gave Himself for your ransom,
-Have up His glory above;
+Gave up His glory above;
 Laid down His life without murmur,
 You from sin’s ruin to save;
 Give Him your heart’s adoration,

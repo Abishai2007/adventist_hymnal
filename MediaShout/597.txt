@@ -7,14 +7,14 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
 Ye servants of the Lord,
-Each in his office wait,
-Observant of His heavenly Word,
-And watchful at His gate.
+Each in his office wait;
+Observant of His heavenly word,
+And watchful at his gate.
 
 {Verse 2}
 Let all your lamps be bright,
-And trim the golden flame,
-Gird up your loins as in His sight,
+And trim the golden flame;
+Gird up your loins as in His sight;
 His coming thus proclaim.
 
 {Verse 3}
@@ -26,5 +26,5 @@ And ready all appear.
 {Verse 4}
 O happy servant, he,
 In such a posture found!
-He shall His Lord with rapture see,
+He shall his Lord with rapture see,
 And be with honour crowned.

@@ -6,35 +6,35 @@ Hymnal: Hymn 546
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 
 {Verse 1}
-The Lord’s my shepherd, I’ll not want
+The Lord’s my Shepherd; I’ll not want.
 He makes me down to lie
-In pastures green; he leadeth me
+In pastures green; He leadeth me
 The quiet waters by.
 He leadeth me, He leadeth me
 The quiet waters by.
 
 {Verse 2}
-My soul he doth restore again
+My soul He doth restore again,
 And me to walk doth make
-Within the paths of righteousness
-Even for his own name’s sake.
-Within the paths of righteousness
-Even for his own name’s sake.
+Within the paths of righteousness,
+E’en for His own name’s sake;
+Within the paths of righteousness,
+E’en for His own name’s sake.
 
 {Verse 3}
-Yea, though I walk through death’s dark vale
-Yet will I fear no ill
-For thou art with me, and thy rod
-And staff me comfort still.
-For thou art with me, and thy rod
+Yea, though I walk in death’s dark vale,
+Yet will I fear no ill;
+For Thou art with me, and Thy rod
+And staff me comfort still;
+For Thou art with me, and Thy rod
 And staff me comfort still.
 
 {Verse 4}
-My table thou has furnished
+My table Thou hast furnished
 In presence of my foes;
-My head thou dost with oil anoint
+My head Thou dost with oil anoint,
 And my cup overflows.
-My head thou dost with oil anoint
+My head Thou dost with oil anoint,
 And my cup overflows.
 
 {Verse 5}

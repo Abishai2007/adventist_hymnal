@@ -6,17 +6,17 @@ Hymnal: Hymn 555
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-Shepherd of tender you,
+Shepherd of tender youth,
 Guiding in love and truth,
-Through devious way;
+Through devious ways;
 Christ our triumphant King,
-We come Thy name to sin,
+We come Thy name to sing,
 Hither our children bring
 To shout Thy praise.
 
 {Verse 2}
-Thou are our holy Lord,
-Thee all subduing Word,
+Thou art our holy Lord,
+The all-subduing Word,
 Healer of strife;
 Thou didst Thyself abase,
 That from sin’s deep disgrace
@@ -24,12 +24,12 @@ Thou mightest save our race,
 And give us life.
 
 {Verse 3}
-Thou are the great High Priest;
-Thou has prepared the feast
+Thou art the great High Priest;
+Thou hast prepared the feast
 Of heavenly love;
 While in our mortal pain
-None call on Thee in vain;
-Help Thou does not disdain,
+None calls on Thee in vain;
+Help Thou dost not disdain,
 Help from above.
 
 {Verse 4}

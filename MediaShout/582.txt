@@ -6,25 +6,25 @@ Hymnal: Hymn 582
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-Working, O Christ, with Thee, working with Thee,
-Unworthy, sinful, weak, though we may be;
-Our all to Thee we give, for Thee alone we live,
-And by Thy grace achieve, working with Thee.
+Working, O Christ, with Thee, Working with Thee,
+Unworthy, sinful, weak, Though we may be;
+Our all to Thee we give, For Thee alone we live,
+And by Thy grace achieve, Working with Thee.
 
 {Verse 2}
-Along the city’s waste, working with Thee,
-Our eager footsteps haste, like Thee to be;
-The poor we gather in, the outcasts raise from sin,
-And labour souls to win, working with Thee.
+Along the city’s waste, Working with Thee,
+Our eager footsteps haste, Like Thee to be;
+The poor we gather in, The outcasts raise from sin,
+And labour souls to win, Working with Thee.
 
 {Verse 3}
-Saviour, we weary not, working with Thee,
-As hard as Thine our lot can never be;
-Our joy and comfort this, “Thy grace sufficent is;”
-This changes toil to bliss, working with Thee.
+Saviour, we weary not, Working with Thee,
+As hard as Thine our lot Can never be;
+Our joy and comfort this, “Thy grace sufficient is;”
+This changes toil to bliss, Working with Thee.
 
 {Verse 4}
-So let us labour on, working with Thee,
-Till earth to Thee is won, from sin set free;
-Till men, from shore to shore, receive Thee, and adore,
-And join us evermore, working with Thee.
+So let us labour on, Working with Thee,
+Till earth to Thee is won, From sin set free;
+Till men, from shore to shore, Receive Thee, and adore,
+And join us evermore, Working with Thee.

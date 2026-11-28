@@ -6,8 +6,8 @@ Hymnal: Hymn 533
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 
 {Verse 1}
-O, for a faith that will not shrink,
-Though pressed by many a foe,
+O for a faith that will not shrink,
+Though pressed by many a foe;
 That will not tremble on the brink of poverty,
 Of poverty or woe; Of poverty or woe;
 
@@ -32,5 +32,5 @@ Nor its soft arts beguile; Nor its soft arts beguile.
 {Verse 5}
 Lord, give me such a faith as this,
 And then, whate’er may come
-I’ll taste, e’en here the hallowed bliss, the hallowed bliss
+I’ll taste e’en here the hallowed bliss, the hallowed bliss
 Of an eternal home; Of an eternal home.
