@@ -1,6 +1,6 @@
 Title: Nothing Between
 Author: 
-Copyright: © Public Domain
+Copyright: Public Domain
 CCLI:
 Hymnal: Hymn 322
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus

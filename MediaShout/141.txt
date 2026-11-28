@@ -1,6 +1,6 @@
 Title: What Child Is This?
 Author: 
-Copyright: © Public Domain
+Copyright: Public Domain
 CCLI:
 Hymnal: Hymn 141
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus

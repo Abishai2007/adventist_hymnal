@@ -1,6 +1,6 @@
 Title: We Give Thee But Thine Own
 Author: 
-Copyright: © Public Domain
+Copyright: Public Domain
 CCLI:
 Hymnal: Hymn 670
 PlayOrder: Verse 1

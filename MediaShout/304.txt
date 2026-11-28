@@ -1,6 +1,6 @@
 Title: Faith of Our Fathers
 Author: 
-Copyright: © Public Domain
+Copyright: Public Domain
 CCLI:
 Hymnal: Hymn 304
 PlayOrder: Verse 1,Verse 2,Verse 3

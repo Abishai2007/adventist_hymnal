@@ -1,6 +1,6 @@
 Title: Bless Thou the Gifts
 Author: 
-Copyright: © Public Domain
+Copyright: Public Domain
 CCLI:
 Hymnal: Hymn 686
 PlayOrder: Verse 1

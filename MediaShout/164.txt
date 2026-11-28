@@ -1,6 +1,6 @@
 Title: There Is a Green Hill Far Away
 Author: 
-Copyright: © Public Domain
+Copyright: Public Domain
 CCLI:
 Hymnal: Hymn 164
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5

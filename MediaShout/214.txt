@@ -1,6 +1,6 @@
 Title: We Have This Hope
 Author: 
-Copyright: © Public Domain
+Copyright: Public Domain
 CCLI:
 Hymnal: Hymn 214
 PlayOrder: Verse 1

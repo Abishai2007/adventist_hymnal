@@ -1,6 +1,6 @@
 Title: Let All the World in Every Corner Sing
 Author: 
-Copyright: © Public Domain
+Copyright: Public Domain
 CCLI:
 Hymnal: Hymn 9
 PlayOrder: Verse 1,Verse 2

@@ -1,6 +1,6 @@
 Title: Thine Is the Glory
 Author: 
-Copyright: © Public Domain
+Copyright: Public Domain
 CCLI:
 Hymnal: Hymn 171
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus

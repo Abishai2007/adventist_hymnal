@@ -1,6 +1,6 @@
 Title: I Vow to Thee, My Country
 Author: 
-Copyright: © Public Domain
+Copyright: Public Domain
 CCLI:
 Hymnal: Hymn 648
 PlayOrder: Verse 1,Verse 2

@@ -1,6 +1,6 @@
 Title: Come, Thou Long Expected Jesus
 Author: 
-Copyright: © Public Domain
+Copyright: Public Domain
 CCLI:
 Hymnal: Hymn 204
 PlayOrder: Verse 1,Verse 2

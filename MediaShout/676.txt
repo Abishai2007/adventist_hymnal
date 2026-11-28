@@ -1,6 +1,6 @@
 Title: Thy Word Is a Lantern
 Author: 
-Copyright: © Public Domain
+Copyright: Public Domain
 CCLI:
 Hymnal: Hymn 676
 PlayOrder: Verse 1
