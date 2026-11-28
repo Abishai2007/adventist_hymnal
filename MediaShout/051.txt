@@ -9,12 +9,12 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 Day is dying in the west;
 Heaven is touching earth with rest;
 Wait and worship while the night
-Sets the evening lamps alight
+Sets her evening lamps alight
 Through all the sky.
 
 {Chorus}
-Holy, holy, holy, Lord God of Hosts!
-Heaven and earth are full of Thee!
+Holy, holy, holy, Lord God of hosts!
+Heaven and earth are full of Thee;
 Heaven and earth are praising Thee,
 O Lord most high!
 
@@ -27,8 +27,8 @@ For Thou art nigh.
 
 {Verse 3}
 While the deepening shadows fall,
-Heart of love enfolding all,
-Through the glory and the grace
+Heart of love, enfolding all,
+Thro’ the glory and the grace
 Of the stars that veil Thy face,
 Our hearts ascend.
 
@@ -36,5 +36,5 @@ Our hearts ascend.
 When forever from our sight
 Pass the stars, the day, the night,
 Lord of angels, on our eyes
-Let eternal morning rise
+Let eternal morning rise,
 And shadows end.

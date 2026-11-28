@@ -8,7 +8,7 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 {Verse 1}
 How lovely is Thy dwelling place,
 O Lord of hosts to me!
-The tabenacles of Thy grace
+The tabernacles of Thy grace
 How pleasant, Lord, they be!
 
 {Verse 2}
@@ -19,7 +19,7 @@ O living God, for Thee.
 
 {Verse 3}
 Behold the sparrow findeth out
-A house where-in to rest;
+A house wherein to rest;
 The swallow also, for herself
 Provided hath a nest.
 

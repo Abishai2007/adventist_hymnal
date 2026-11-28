@@ -6,9 +6,9 @@ Hymnal: Hymn 31
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-Tell out my soul, the greatness of the Lord:
-Unnumbered blessings, give my spirit voice;
-Tender to me the promise of His Word;
+Tell out, my soul, the greatness of the Lord:
+Unnumbered blessings give my spirit voice;
+Tender to me the promise of His word;
 In God my Saviour shall my heart rejoice.
 
 {Verse 2}

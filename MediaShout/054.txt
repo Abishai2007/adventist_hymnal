@@ -6,7 +6,7 @@ Hymnal: Hymn 54
 PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
-O gladsome light,
+O gladsome light, O grace
 Of God the Father’s face,
 The eternal splendour wearing;
 Celestial, holy, blest,
@@ -15,7 +15,7 @@ Joyful in Thine appearing.
 
 {Verse 2}
 Now e’er day fadeth quite,
-We see the evening light,
+We see the ev’ning light,
 Our wonted hymn outpouring;
 Father of might unknown,
 Thee His incarnate Son,
@@ -24,7 +24,7 @@ And Holy Spirit adoring.
 {Verse 3}
 To Thee of right belongs
 All praise of holy songs,
-O Son of God, life giver;
-Thee, therefore, O most high,
+O Son of God, life-giver;
+Thee therefore, O most high,
 The world doth glorify
 And shall exalt forever.
