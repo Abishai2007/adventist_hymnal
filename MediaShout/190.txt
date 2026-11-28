@@ -8,8 +8,8 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 {Verse 1}
 Jesus loves me! this I know,
 For the Bible tells me so;
-Little ones to Him belong
-They are weak but He is strong
+Little ones to Him belong,
+They are weak, but He is strong.
 
 {Chorus}
 Yes, Jesus loves me!
@@ -25,6 +25,6 @@ Let His little child come in.
 
 {Verse 3}
 Jesus, take this heart of mine,
-Make it pure and wholly thine;
+Make it pure and wholly Thine;
 On the cross You died for me,
 I will love and live for Thee.

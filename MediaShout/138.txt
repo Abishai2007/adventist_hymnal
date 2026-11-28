@@ -8,7 +8,7 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus
 {Verse 1}
 There’s a star in the east on Christmas morn.
 Rise up, shepherd, and follow.
-It will lead to the place and where the Saviour’s born,
+It will lead to the place where the Saviour’s born,
 Rise up, shepherd, and follow.
 
 {Chorus}
@@ -17,8 +17,8 @@ Rise up, shepherd, and follow.
 Leave your ewes and leave your rams,
 Rise up, shepherd, and follow.
 
-Follow, follow,
-Rise up shepherd, and follow.
+Follow, Follow,
+Rise up, shepherd, and follow.
 Follow the star of Bethlehem,
 Rise up, shepherd, and follow.
 

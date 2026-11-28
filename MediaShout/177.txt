@@ -6,7 +6,7 @@ Hymnal: Hymn 177
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-Jesus, your blood and righteousness
+Jesus, Your blood and righteousness
 My beauty are, my glorious dress;
 Mid flaming worlds, in these arrayed,
 With joy shall I lift up my head.
@@ -14,11 +14,11 @@ With joy shall I lift up my head.
 {Verse 2}
 Bold shall I stand in that great day,
 Cleansed and redeemed, no debt to pay;
-For by your cross absolved I am
+For by Your cross, absolved I am
 From sin and guilt, from fear and shame.
 
 {Verse 3}
-Lord, I believe your precious blood,
+Lord, I believe Your precious blood,
 Which at the mercy seat of God
 Pleads for the captives’ liberty,
 Was also shed in love for me.

@@ -3,7 +3,7 @@ Author:
 Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 172
-PlayOrder: Intro,Verse 1,Verse 2,Verse 3,Verse 4
+PlayOrder: Intro,Verse 1,Verse 2,Verse 3,Verse 4,Intro
 
 {Intro}
 Alleluia, alleluia, alleluia!
@@ -15,7 +15,7 @@ Now be the song of praise begun. Alleluia!
 
 {Verse 2}
 The pow’rs of death have done their worst,
-But Christ their legions has dispersed.
+But Christ their legions hath dispersed.
 Let shouts of holy joy outburst. Alleluia!
 
 {Verse 3}

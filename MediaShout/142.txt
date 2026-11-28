@@ -7,28 +7,28 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 
 {Verse 1}
 Angels we have heard on high
-Sweetly singing o’er the plains,
+Singing sweetly through the night,
 And the mountains in reply
-Echoing their joyous strains.
+Echoing their brave delight.
 
 {Chorus}
-Gloria, in excelsis Deo!
-Gloria, in excelsis Deo!
+Gloria in excelsis Deo,
+Gloria in excelsis Deo.
 
 {Verse 2}
 Shepherds, why this jubilee?
-Why your joyous strains prolong?
-What the gladsome tidings be
-Which inspire your heavenly song?
+Why these songs of happy cheer?
+What great brightness did you see?
+What glad tidings did you hear?
 
 {Verse 3}
 Come to Bethlehem and see
-Christ Whose birth the angels sing;
+Him whose birth the angels sing;
 Come, adore on bended knee,
-Christ the Lord, the newborn King.
+Christ, the Lord, the newborn King.
 
 {Verse 4}
 See Him in a manger laid,
-Whom the choirs of angels praise;
+Whom the angels praise above;
 Mary, Joseph, lend your aid,
-While our hearts in love we raise.
+While we raise our hearts in love.

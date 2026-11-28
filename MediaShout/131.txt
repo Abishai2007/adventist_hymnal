@@ -6,7 +6,7 @@ Hymnal: Hymn 131
 PlayOrder: Verse 1,Verse 2
 
 {Verse 1}
-Lo, how a rose e’re blooming
+Lo, how a rose e’er blooming
 From tender stem hath sprung,
 Of Jesse’s lineage coming
 As men of old have sung.
