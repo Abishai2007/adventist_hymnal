@@ -9,7 +9,7 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 Watchman, blow the gospel trumpet,
 Every soul a warning give;
 Whosoever hears the message
-May repent, and, turn and live.
+May repent, and turn and live.
 
 {Chorus}
 Blow the trumpet, trusty watchman,

@@ -8,11 +8,11 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 {Verse 1}
 King of my life, I crown Thee now,
 Thine shall the glory be;
-Lest I forget Thy thorn crowned brow,
+Lest I forget Thy thorn-crowned brow,
 Lead me to Calvary.
 
 {Chorus}
-Lest I forget Gethsemane,
+Lest I forget Gethsemane;
 Lest I forget Thine agony;
 Lest I forget Thy love for me,
 Lead me to Calvary.
@@ -24,7 +24,7 @@ Angels in robes of light arrayed
 Guarded Thee whilst Thou slept.
 
 {Verse 3}
-Let me like Mary, through the gloom,
+Let me like Mary, thru the gloom,
 Come with a gift to Thee;
 Show to me now the empty tomb,
 Lead me to Calvary.

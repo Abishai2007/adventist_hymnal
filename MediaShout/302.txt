@@ -6,7 +6,7 @@ Hymnal: Hymn 302
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 
 {Verse 1}
-In the blood from the cross,
+In the blood from the cross
 I have been washed from sin;
 But to be free from dross,
 Still I would enter in.
@@ -20,7 +20,7 @@ Under the precious blood.
 {Verse 2}
 Day by day, hour by hour,
 Blessings are sent to me;
-But for more of His power,
+But for more of His power
 Ever my prayer shall be.
 
 {Verse 3}

@@ -6,7 +6,7 @@ Hymnal: Hymn 332
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 
 {Verse 1}
-Oh now I see the crimson wave,
+O now I see the crimson wave,
 The fountain deep and wide;
 Jesus, my Lord, mighty to save,
 Points to His wounded side.
@@ -20,7 +20,7 @@ It cleanseth me, yes, cleanseth me.
 {Verse 2}
 I see the new creation rise,
 I hear the speaking blood;
-It speaks polluted nature dies,
+It speaks—polluted nature dies,
 Sinks ’neath the cleansing flood.
 
 {Verse 3}

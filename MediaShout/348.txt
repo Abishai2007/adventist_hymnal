@@ -6,41 +6,41 @@ Hymnal: Hymn 348
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-The church’s one foundation
-is Jesus Christ her Lord;
-she is his new creation
-by water and the Word.
-From heaven he came and sought her
-to be his holy bride;
-with his own blood he bought her,
-and for her life he died.
+The church has one foundation,
+’Tis Jesus Christ her Lord;
+She is His new creation,
+By water and the word;
+From heaven He came and sought her
+To be His holy bride;
+With His own blood He bought her,
+And for her life He died.
 
 {Verse 2}
 Elect from every nation,
-yet one o’er all the earth;
-her charter of salvation,
-one Lord, one faith, one birth;
-one holy name she blesses,
-partakes one holy food,
-and to one hope she presses,
-with every grace endued.
+Yet one o’er all the earth,
+Her charter of salvation,
+One Lord, one faith, one birth;
+One holy name she blesses,
+Partakes one holy food,
+And to one hope she presses,
+With every grace endued.
 
 {Verse 3}
-Though with a scornful wonder
-we see her sore oppressed,
-by schisms rent asunder,
-by heresies distressed,
-yet saints their watch are keeping;
-their cry goes up, “How long?”
+Though with a scornful wonder,
+Men see her sore oppressed,
+Though foes would rend asunder
+The Rock where she doth rest,
+Yet saints their faith are keeping;
+Their cry goes up, “How long?”
 And soon the night of weeping
-shall be the morn of song.
+Shall be the morn of song.
 
 {Verse 4}
 ’Mid toil and tribulation,
-and tumult of her war,
-she waits the consummation
-of peace forevermore;
-till, with the vision glorious,
-her longing eyes are blest,
-and the great church victorious
-shall be the church at rest.
+And tumult of her war,
+She waits the consummation
+Of peace forevermore;
+Till with the vision glorious
+Her longing eyes are blest,
+And the great church victorious
+Shall be the church at rest.

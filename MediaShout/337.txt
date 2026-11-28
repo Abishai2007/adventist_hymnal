@@ -6,19 +6,21 @@ Hymnal: Hymn 337
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 
 {Verse 1}
-Redeemed, how I love to proclaim it!
+Redeemed! how I love to proclaim it!
 Redeemed by the blood of the Lamb;
 Redeemed through His infinite mercy,
-His child and forever I am.
+His child, and forever, I am.
 
 {Chorus}
 Redeemed, redeemed,
+(Redeemed, redeemed,)
 Redeemed by the blood of the Lamb;
 Redeemed, redeemed,
-His child and forever I am.
+(Redeemed, redeemed,)
+His child, and forever, I am.
 
 {Verse 2}
-Redeemed, and so happy in Jesus,
+Redeemed! and so happy in Jesus!
 No language my rapture can tell;
 I know that the light of His presence
 With me doth continually dwell.
@@ -26,5 +28,5 @@ With me doth continually dwell.
 {Verse 3}
 I know there’s a crown that is waiting
 In yonder bright mansion for me;
-And soon, with the spirit made perfect,
+And soon, with the saints made perfect,
 At home with the Lord I shall be.

@@ -6,9 +6,9 @@ Hymnal: Hymn 323
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-O for a heart to praise my God,
+O for a heart to praise my God!
 A heart from sin set free,
-A heart that always feels Thy blood
+A heart that always feels Thy blood,
 So freely shed for me.
 
 {Verse 2}
@@ -18,9 +18,9 @@ Where only Christ is heard to speak,
 Where Jesus reigns alone.
 
 {Verse 3}
-A heart in every thought renewed
+A heart in every thought renewed,
 And full of love divine,
-Perfect and right and pure and good,
+Perfect, and right, and pure, and good,
 A copy, Lord, of Thine.
 
 {Verse 4}

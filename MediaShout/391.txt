@@ -6,6 +6,7 @@ Hymnal: Hymn 391
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
+Welcome, welcome, day of rest,
 To the world in kindness given;
 Welcome to this humble breast,
 As the beaming light from heaven.
