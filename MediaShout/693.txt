@@ -1,6 +1,6 @@
 Title: Almighty Father
-Author: ©
-Copyright: Public Domain
+Author: 
+Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 693
 PlayOrder: Verse 1

@@ -1,6 +1,6 @@
 Title: Open My Eyes That I May See
-Author: ©
-Copyright: Public Domain
+Author: 
+Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 326
 PlayOrder: Verse 1,Verse 2,Verse 3

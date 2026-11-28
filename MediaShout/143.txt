@@ -1,6 +1,6 @@
 Title: Silent Night, Holy Night
-Author: ©
-Copyright: Public Domain
+Author: 
+Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 143
 PlayOrder: Verse 1,Verse 2,Verse 3

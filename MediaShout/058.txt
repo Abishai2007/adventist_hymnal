@@ -1,6 +1,6 @@
 Title: Hark, the Vesper Hymn Is Stealing
-Author: ©
-Copyright: Public Domain
+Author: 
+Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 58
 PlayOrder: Verse 1,Verse 2

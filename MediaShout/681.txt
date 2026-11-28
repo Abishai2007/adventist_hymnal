@@ -1,6 +1,6 @@
 Title: This Is the Day the Lord Hath Made
-Author: ©
-Copyright: Public Domain
+Author: 
+Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 681
 PlayOrder: Verse 1

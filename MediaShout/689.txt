@@ -1,6 +1,6 @@
 Title: Day by Day, Dear Lord
-Author: ©
-Copyright: Public Domain
+Author: 
+Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 689
 PlayOrder: Verse 1

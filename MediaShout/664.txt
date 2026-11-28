@@ -1,6 +1,6 @@
 Title: Sevenfold Amen
-Author: ©
-Copyright: Public Domain
+Author: 
+Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 664
 PlayOrder: Verse 1

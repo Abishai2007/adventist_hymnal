@@ -1,6 +1,6 @@
 Title: Rock of Ages
-Author: ©
-Copyright: Public Domain
+Author: 
+Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 300
 PlayOrder: Verse 1,Verse 2,Verse 3

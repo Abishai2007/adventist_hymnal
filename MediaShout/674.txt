@@ -1,6 +1,6 @@
 Title: Shalom
-Author: ©
-Copyright: Public Domain
+Author: 
+Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 674
 PlayOrder: Verse 1

@@ -1,6 +1,6 @@
 Title: The Spacious Firmament
-Author: ©
-Copyright: Public Domain
+Author: 
+Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 96
 PlayOrder: Verse 1,Verse 2,Verse 3

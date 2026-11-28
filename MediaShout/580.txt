@@ -1,6 +1,6 @@
 Title: This Little Light of Mine
-Author: ©
-Copyright: Public Domain
+Author: 
+Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 580
 PlayOrder: Verse 1,Verse 2,Verse 3

@@ -1,6 +1,6 @@
 Title: Lo, How a Rose E’er Blooming
-Author: ©
-Copyright: Public Domain
+Author: 
+Copyright: © Public Domain
 CCLI:
 Hymnal: Hymn 131
 PlayOrder: Verse 1,Verse 2
