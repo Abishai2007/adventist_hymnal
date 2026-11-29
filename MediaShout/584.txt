@@ -6,29 +6,43 @@ Hymnal: Hymn 584
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5,Verse 6,Verse 7
 
 {Verse 1}
-There’s a Spirit in the air, Telling Christians everywhere
-“Praise the love that Christ revealed, Living, working in our world.”
+There’s a Spirit in the air,
+Telling Christians everywhere
+“Praise the love that Christ revealed,
+Living, working in our world.”
 
 {Verse 2}
-Lose your shyness, find your tongue; Tell the world what God has done:⁠
-God in Christ has come to stay, We can see His pow’r today.
+Lose your shyness, find your tongue;
+Tell the world what God has done:⁠
+God in Christ has come to stay,
+We can see His pow’r today.
 
 {Verse 3}
-When believers break the bread, When a hungry child is fed:⁠
-Praise the love that Christ revealed, Living, working in our world.
+When believers break the bread,
+When a hungry child is fed:⁠
+Praise the love that Christ revealed,
+Living, working in our world.
 
 {Verse 4}
-Still His Spirit leads the fight, Seeing wrong and setting right:⁠
-God in Christ has come to stay, We can see His pow’r today.
+Still His Spirit leads the fight,
+Seeing wrong and setting right:⁠
+God in Christ has come to stay,
+We can see His pow’r today.
 
 {Verse 5}
-When a stranger’s not alone, Where the homeless find a home,
-Praise the love that Christ revealed, Living, working in our world.
+When a stranger’s not alone,
+Where the homeless find a home,
+Praise the love that Christ revealed,
+Living, working in our world.
 
 {Verse 6}
-May His Spirit fill our praise, Guide our thoughts and change our ways.
-God in Christ has come to stay, We can see His power today.
+May His Spirit fill our praise,
+Guide our thoughts and change our ways.
+God in Christ has come to stay,
+We can see His power today.
 
 {Verse 7}
-There’s a Spirit in the air, Calling people everywhere;
-Praise the love that Christ revealed: Living, working in our world.
+There’s a Spirit in the air,
+Calling people everywhere;
+Praise the love that Christ revealed:⁠
+Living, working in our world.

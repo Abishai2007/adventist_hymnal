@@ -6,23 +6,30 @@ Hymnal: Hymn 367
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 
 {Verse 1}
-Rescue the perishing, Care for the dying;
+Rescue the perishing,
+Care for the dying;
 Snatch them in pity from sin and the grave;
-Weep o’er the erring one, Lift up the fallen,
+Weep o’er the erring one,
+Lift up the fallen,
 Tell them of Jesus, the mighty to save.
 
 {Chorus}
-Rescue the perishing, Care for the dying;
+Rescue the perishing,
+Care for the dying;
 Jesus is merciful, Jesus will save.
 
 {Verse 2}
-Though they are slighting Him, Still He is waiting,
+Though they are slighting Him,
+Still He is waiting,
 Waiting the penitent child to receive.
-Plead with them earnestly, Plead with them gently;
+Plead with them earnestly,
+Plead with them gently;
 He will forgive if they only believe.
 
 {Verse 3}
-Rescue the perishing, Duty demands it;
+Rescue the perishing,
+Duty demands it;
 Strength for thy labour the Lord will provide;
-Back to the narrow way Patiently win them;
+Back to the narrow way
+Patiently win them;
 Tell the poor wanderer a Saviour has died.

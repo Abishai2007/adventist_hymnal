@@ -6,9 +6,11 @@ Hymnal: Hymn 466
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 
 {Verse 1}
-Far away in the depths of my spirit tonight,
+Far away in the depths
+of my spirit tonight,
 Rolls a melody sweeter than psalm;
-In celestial-like strains it unceasingly falls
+In celestial-like strains
+it unceasingly falls
 O’er my soul like an infinite calm.
 
 {Chorus}
@@ -18,19 +20,25 @@ Sweep over my spirit forever, I pray,
 In fathomless billows of love.
 
 {Verse 2}
-What a treasure I have in this wonderful peace,
+What a treasure I have
+in this wonderful peace,
 Buried deep in my innermost soul,
-So secure that no power can mine it away,
+So secure that no power
+can mine it away,
 While the years of eternity roll!
 
 {Verse 3}
-I believe when I rise to that city of peace,
+I believe when I rise
+to that city of peace,
 Where the Author of peace I shall see,
-That one strain of the song which the ransomed will sing,
+That one strain of the song
+which the ransomed will sing,
 In that heavenly kingdom will be—
 
 {Verse 4}
-Weary soul, without gladness or comfort or rest,
+Weary soul, without gladness
+or comfort or rest,
 Passing down the rough pathway of time!
-Make the Saviour your friend ere the shadows grow dark;
+Make the Saviour your friend
+ere the shadows grow dark;
 O accept of this peace so sublime.
