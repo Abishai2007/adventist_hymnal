@@ -9,6 +9,7 @@ PlayOrder: Verse 1,Verse 2,Verse 3
 Christ for the world we sing;
 The world to Christ we bring
 With loving zeal;
+
 The poor and them that mourn,
 The faint and overborne,
 Sinsick and sorrow-worn,
@@ -18,6 +19,7 @@ Whom Christ doth heal.
 Christ for the world we sing;
 The world to Christ we bring
 With fervent prayer;
+
 The wayward and the lost,
 By restless passions tossed,
 Redeemed at countless cost
@@ -27,6 +29,7 @@ From dark despair.
 Christ for the world we sing;
 The world to Christ we bring
 With joyful song;
+
 The newborn souls, whose days,
 Reclaimed from error’s ways,
 Inspired with hope and praise,
