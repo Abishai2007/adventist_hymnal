@@ -67,3 +67,7 @@ He’s my Friend.
 - A second review pass resolved the reviewers' leftover notes (joins of fragment lines, a few re-flows, and slide shapes after joins). Wording was compared with the printed pages for the doubtful cases; the only wording changes against `3aaca7e` are 331 ("And shield my soul from sin.") and 481 ("Beside the Syrian sea," and "Interpreted by love."), both taken from the hymnal. Trailing spaces were stripped.
 - Result: no slide is over 6 lines (no 7-line slides remain); no slide of 1 or 2 lines inside a longer section; about 4,000 slides in all; no line is 40 or more characters, and only 14 lines sit at exactly 39, each reading as one phrase (147, 161, 172, 173, 250, 260, 352, 361, 405, 415, 417, 423). Headers and section labels are unchanged from `3aaca7e`.
 - Open items for the owner: about 68 slides end on a colon line that closes a unit; some hymns have verses two or more lines apart because a pair could be joined in some verses but not others (017, 056, 062, 096, 172, 174, 182, 200, 202, 212, 291, 336, 396, 442, 446, 451, 471, 507; 069, 311 and 578 come from echo lines in the source); about 1,300 lines of 35 to 39 characters stay whole; about 355 lines are two words long (many are natural).
+
+## Header corrections
+
+- `Author:` holds only the words credit: no `Words:` label, no `Music:` part, no Scripture reference. References go in the `scripture` column of `hymn-metadata.csv`. Proclaim's text import ignores a `Tags:` header (tested 2026-11-29), so do not add one.
