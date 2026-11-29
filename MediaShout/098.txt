@@ -1,9 +1,9 @@
 Title: Can You Count the Stars?
 Author: Words: Wilhelm Hey; Music: German Folk Tune
-Copyright: Projection Not Permitted
+Copyright: Public Domain
 CCLI: 0
 Hymnal: Hymn 98
-PlayOrder: Verse 1,Verse 2,Verse 3
+PlayOrder: Verse 1,Verse 3
 
 {Verse 1}
 Can you count the stars that brightly
