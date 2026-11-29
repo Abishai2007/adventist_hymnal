@@ -1,7 +1,7 @@
 Title: Lord, Bless Our Homes
 Author: Words: Frank von Christierson; Music: David Evans
 Copyright: Projection Not Permitted
-CCLI:
+CCLI: 0
 Hymnal: Hymn 654
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

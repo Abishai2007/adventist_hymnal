@@ -1,7 +1,7 @@
 Title: I Surrender All
 Author: Words: J. W. VanDeVenter; Music: W. S. Weeden
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 309
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 

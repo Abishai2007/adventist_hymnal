@@ -1,7 +1,7 @@
 Title: Shepherd of Tender Youth
 Author: Words: Clement of Alexandria, c. 200, Tr. by Henry M. Dexter; Music: Edward Bunnett
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 555
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

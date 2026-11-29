@@ -1,7 +1,7 @@
 Title: Whiter Than Snow
 Author: Words: James Nicholson; Music: William G. Fischer
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 318
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 

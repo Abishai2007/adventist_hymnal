@@ -1,7 +1,7 @@
 Title: O Day of Rest and Gladness
 Author: Words: Christopher Wordsworth alt.; Music: Gesangbuch der Herzogl. Hofkapelle
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 382
 PlayOrder: Verse 1,Verse 2,Verse 3
 

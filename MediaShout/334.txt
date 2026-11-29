@@ -1,7 +1,7 @@
 Title: Come, Thou Fount of Every Blessing
 Author: Words: Robert Robinson; Music: John Wyeth’s Repository
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 334
 PlayOrder: Verse 1,Verse 2,Verse 3
 

@@ -1,7 +1,7 @@
 Title: Tell Me the Old, Old Story
 Author: Words: Katherine Hankey; Music: William H. Doane
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 196
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

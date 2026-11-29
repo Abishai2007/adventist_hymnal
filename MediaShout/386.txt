@@ -1,7 +1,7 @@
 Title: The Sacred Anthem
 Author: Words: Ottilie Stafford; Music: Melvin West
 Copyright: Projection Not Permitted
-CCLI:
+CCLI: 0
 Hymnal: Hymn 386
 PlayOrder: Verse 1,Verse 2,Verse 3
 

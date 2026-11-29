@@ -1,7 +1,7 @@
 Title: Glorious Things of Thee Are Spoken
 Author: Words: John Newton; Music: F. Joseph Haydn
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 423
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

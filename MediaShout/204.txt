@@ -1,7 +1,7 @@
 Title: Come, Thou Long Expected Jesus
 Author: Words: Charles Wesley alt.; Music: Rowland H. Prichard, Arr. by Ralph Vaughan Williams
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 204
 PlayOrder: Verse 1,Verse 2
 

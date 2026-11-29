@@ -1,7 +1,7 @@
 Title: Infant Holy, Infant Lowly
 Author: Words: Polish carol, Tr. by Edith M. Gellibrand Reed; Music: Polish carol melody, c. 13th century
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 127
 PlayOrder: Verse 1,Verse 2
 

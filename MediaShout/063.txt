@@ -1,7 +1,7 @@
 Title: O Come, Let Us Sing to the Lord
 Author: Words: Psalm 95:1-6; Music: Scottish Psalter, From A Collection of Hymns and Sacred Poems, Dublin
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 63
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 

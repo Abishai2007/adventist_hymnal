@@ -1,7 +1,7 @@
 Title: Ye Watchers and Ye Holy Ones
 Author: Words: Athelstan Riley; Music: Geistliche Kirchengesänge, Köln, Arr. by Ralph Vaughan Williams
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 91
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

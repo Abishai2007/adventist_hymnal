@@ -1,7 +1,7 @@
 Title: My Song Is Love Unknown
 Author: Words: Samuel Crossman; Music: John Ireland
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 188
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5,Verse 6
 

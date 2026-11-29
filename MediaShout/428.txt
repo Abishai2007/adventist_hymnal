@@ -1,7 +1,7 @@
 Title: Sweet By and By
 Author: Words: S. F. Bennett; Music: J. P. Webster
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 428
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

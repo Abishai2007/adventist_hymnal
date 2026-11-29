@@ -1,7 +1,7 @@
 Title: Love at Home
 Author: Words: John H. McNaughton; Music: John H. McNaughton
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 652
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

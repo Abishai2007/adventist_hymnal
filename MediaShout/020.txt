@@ -1,7 +1,7 @@
 Title: O Praise Ye the Lord
 Author: Words: Psalm 150, Henry W. Baker; Music: Charles H. H. Parry
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 20
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

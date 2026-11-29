@@ -1,7 +1,7 @@
 Title: Chief of Sinners
 Author: Words: William McComb; Music: Arr. by Benjamin Carr
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 295
 PlayOrder: Verse 1,Verse 2,Verse 3
 

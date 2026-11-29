@@ -1,7 +1,7 @@
 Title: This Is the Day the Lord Hath Made
 Author: Words: Isaac Watts; Music: Attr. to Lucius Chapin
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 681
 PlayOrder: Verse 1
 

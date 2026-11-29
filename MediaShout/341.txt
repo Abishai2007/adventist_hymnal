@@ -1,7 +1,7 @@
 Title: To God Be the Glory
 Author: Words: Fanny J. Crosby; Music: William H. Doane
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 341
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

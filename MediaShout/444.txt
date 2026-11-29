@@ -1,7 +1,7 @@
 Title: I’m a Pilgrim
 Author: Words: Mary S. B. Dana; Music: Arr. from an Italian air
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 444
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

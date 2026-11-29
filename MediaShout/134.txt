@@ -1,7 +1,7 @@
 Title: O Jesus Sweet
 Author: Words: Valentin Thilo?, Tr. by E. Harold Geer; Music: Auserlesene...Kirchengesänge, Harm. by J. S. Bach, Arr. by E. Harold Geer
 Copyright: Projection Not Permitted
-CCLI:
+CCLI: 0
 Hymnal: Hymn 134
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

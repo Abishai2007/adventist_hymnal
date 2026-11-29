@@ -1,7 +1,7 @@
 Title: Higher Ground
 Author: Words: Johnson Oatman, Jr.; Music: Charles H. Gabriel
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 625
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 

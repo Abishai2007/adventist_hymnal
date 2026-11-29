@@ -1,7 +1,7 @@
 Title: Blest Be the Tie That Binds
 Author: Words: John Fawcett; Music: From Johann G. Naegeli, Arr. by Lowell Mason
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 350
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

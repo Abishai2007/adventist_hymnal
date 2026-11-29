@@ -1,7 +1,7 @@
 Title: There’s a Song in the Air
 Author: Words: Josiah G. Holland; Music: Karl P. Harrington
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 120
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

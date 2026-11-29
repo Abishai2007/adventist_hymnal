@@ -1,7 +1,7 @@
 Title: Praise God, From Whom All Blessings
 Author: Words: Thomas Ken; Music: Louis Bourgeois
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 695
 PlayOrder: Verse 1
 

@@ -1,7 +1,7 @@
 Title: Day by Day
 Author: Words: Carolina Sandell Berg; Music: Oscar Ahnfelt, Arr. by Melvin West
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 532
 PlayOrder: Verse 1,Verse 2,Verse 3
 

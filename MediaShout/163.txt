@@ -1,7 +1,7 @@
 Title: At the Cross
 Author: Words: Isaac Watts, Ref. by Ralph E. Hudson; Music: Ralph E. Hudson
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 163
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

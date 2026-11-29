@@ -1,7 +1,7 @@
 Title: O Worship the King
 Author: Words: Psalm 104, Robert Grant; Music: Wm. Gardiner’s Sacred Melodies
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 83
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

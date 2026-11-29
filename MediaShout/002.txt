@@ -1,7 +1,7 @@
 Title: All Creatures of Our God and King
 Author: Words: Francis of Assisi, Para. by William H. Draper; Music: Geistliche Kirchengesänge, Köln, Arr. by Ralph Vaughan Williams
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 2
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 

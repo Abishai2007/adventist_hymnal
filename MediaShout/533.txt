@@ -1,7 +1,7 @@
 Title: O for a Faith
 Author: Words: William H. Bathurst; Music: Jeremiah Ingalls
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 533
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 

@@ -1,7 +1,7 @@
 Title: Hark! Ten Thousand Harps and Voices
 Author: Words: Thomas Kelly; Music: Lowell Mason
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 222
 PlayOrder: Verse 1,Verse 2,Verse 3
 

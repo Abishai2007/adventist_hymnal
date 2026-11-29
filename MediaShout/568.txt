@@ -1,7 +1,7 @@
 Title: Make Me a Captive, Lord
 Author: Words: George Matheson; Music: George W. Martin, Arr. by Arthur S. Sullivan
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 568
 PlayOrder: Verse 1,Verse 2,Verse 3
 

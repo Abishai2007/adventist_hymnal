@@ -1,7 +1,7 @@
 Title: Go to Dark Gethsemane
 Author: Words: James Montgomery; Music: Richard Redhead
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 157
 PlayOrder: Verse 1,Verse 2,Verse 3
 

@@ -1,7 +1,7 @@
 Title: O Love, How Deep, How Broad
 Author: Words: Attr. to Thomas a Kempis, Tr. by Benjamin Webb alt.; Music: James Bingham
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 148
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 

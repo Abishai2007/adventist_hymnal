@@ -1,7 +1,7 @@
 Title: Wondrous Love
 Author: Words: Attr. to Alexander Means; Music: Southern Harmony, Harm. by Richard Proulx
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 162
 PlayOrder: Verse 1,Verse 2,Verse 3
 

@@ -1,7 +1,7 @@
 Title: Let All Mortal Flesh Keep Silence
 Author: Words: Liturgy of St. James, Tr. by Gerard Moultrie; Music: 17th century French carol
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 662
 PlayOrder: Verse 1
 

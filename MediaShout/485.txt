@@ -1,7 +1,7 @@
 Title: I Must Tell Jesus
 Author: Words: Elisha A. Hoffman; Music: Elisha A. Hoffman
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 485
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

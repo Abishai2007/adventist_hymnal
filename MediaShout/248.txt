@@ -1,7 +1,7 @@
 Title: O, How I Love Jesus
 Author: Words: Frederick Whitfield; Music: 19th century American Melody
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 248
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

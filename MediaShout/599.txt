@@ -1,7 +1,7 @@
 Title: Rejoice, Rejoice, Believers
 Author: Words: Laurentius Laurenti; Music: Johann Michael Haydn
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 599
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

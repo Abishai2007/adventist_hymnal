@@ -1,7 +1,7 @@
 Title: O Brother, Be Faithful
 Author: Words: Uriah Smith; Music: Isaac Woodbury
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 602
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

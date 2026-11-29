@@ -1,7 +1,7 @@
 Title: Joyful, Joyful, We Adore Thee
 Author: Words: Henry van Dyke; Music: Melody from Ninth Symphony, Ludwig van Beethoven
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 12
 PlayOrder: Verse 1,Verse 2,Verse 3
 

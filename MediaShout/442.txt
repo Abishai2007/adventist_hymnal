@@ -1,7 +1,7 @@
 Title: How Sweet Are the Tidings
 Author: Words: Anon.; Music: Arranged from John R. Thomas
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 442
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 

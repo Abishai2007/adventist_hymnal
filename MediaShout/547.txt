@@ -1,7 +1,7 @@
 Title: Be Thou My Vision
 Author: Words: 8th century Irish, Tr. by Mary Byrne, Versified by Eleanor Hull; Music: Arr. by David Evans
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 547
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

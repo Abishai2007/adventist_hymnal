@@ -1,7 +1,7 @@
 Title: How Beauteous Are Their Feet
 Author: Words: Isaac Watts; Music: From Williams’ Psalmody
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 372
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 

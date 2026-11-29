@@ -1,7 +1,7 @@
 Title: My Shepherd Will Supply My Need
 Author: Words: Psalm 23, Isaac Watts, Adapt. by Melvin West; Music: From Southern Harmony, Harm. by Virgil Thomson
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 104
 PlayOrder: Verse 1,Verse 2,Verse 3
 

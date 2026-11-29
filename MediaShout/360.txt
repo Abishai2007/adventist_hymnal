@@ -1,7 +1,7 @@
 Title: From the Eastern Mountains
 Author: Words: Godfrey Thring; Music: William H. Ferguson
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 360
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

@@ -1,7 +1,7 @@
 Title: I Need Thee Every Hour
 Author: Words: Annie S. Hawks; Music: Robert Lowry
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 483
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 

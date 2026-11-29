@@ -1,7 +1,7 @@
 Title: The King Shall Come
 Author: Words: Based on the Greek, John Brownlie alt.; Music: From Kentucky Harmony, Arr. by Melvin West
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 215
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 

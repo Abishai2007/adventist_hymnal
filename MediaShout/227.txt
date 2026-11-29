@@ -1,7 +1,7 @@
 Title: Jesus Shall Reign
 Author: Words: Isaac Watts, Psalm 72:8-19; Music: John Hatton, Arr. by Melvin West
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 227
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

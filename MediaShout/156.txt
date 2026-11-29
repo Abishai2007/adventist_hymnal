@@ -1,7 +1,7 @@
 Title: O Sacred Head Now Wounded
 Author: Words: Attr. to Bernard of Clairvaux, Tr. (German) by Paul Gerhardt, Tr. (English) by James W. Alexander; Music: Hans Leo Hassler, Arr. by J. S. Bach
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 156
 PlayOrder: Verse 1,Verse 2,Verse 3
 

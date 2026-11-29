@@ -1,7 +1,7 @@
 Title: Amens
 Author: Music: A. Dresden Amen, Traditional, B. Robert Ramsay, C, D, E. Melvin West, F. Danish
 Copyright: Projection Not Permitted
-CCLI:
+CCLI: 0
 Hymnal: Hymn 663
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5,Verse 6
 

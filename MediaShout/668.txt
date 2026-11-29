@@ -1,7 +1,7 @@
 Title: O Thou Who Hearest
 Author: Words: Frederick A. Jackson; Music: Frederick Atkinson
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 668
 PlayOrder: Verse 1
 

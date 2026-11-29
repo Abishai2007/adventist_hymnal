@@ -1,7 +1,7 @@
 Title: Mine Eyes Have Seen the Glory
 Author: Words: Julia Ward Howe alt.; Music: Arr. from camp meeting song
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 647
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

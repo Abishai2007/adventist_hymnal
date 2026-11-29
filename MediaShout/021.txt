@@ -1,7 +1,7 @@
 Title: Immortal, Invisible, God Only Wise
 Author: Words: Walter Chalmers Smith; Music: Welsh Melody
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 21
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

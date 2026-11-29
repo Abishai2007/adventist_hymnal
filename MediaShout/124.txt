@@ -1,7 +1,7 @@
 Title: Away in a Manger
 Author: Words: Anon. from Little Children’s Book; Music: William J. Kirkpatrick
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 124
 PlayOrder: Verse 1,Verse 2,Verse 3
 

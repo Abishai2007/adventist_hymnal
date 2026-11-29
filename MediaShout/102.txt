@@ -1,7 +1,7 @@
 Title: Unto the Hills
 Author: Words: John Campbell; Music: James Bingham
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 102
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

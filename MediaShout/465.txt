@@ -1,7 +1,7 @@
 Title: I Heard the Voice of Jesus
 Author: Words: Horatius Bonar; Music: Mel. coll. by Lucy Broadwood, Arr. by Ralph Vaughan Williams
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 465
 PlayOrder: Verse 1,Verse 2,Verse 3
 

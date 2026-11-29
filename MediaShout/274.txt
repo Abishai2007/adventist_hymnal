@@ -1,7 +1,7 @@
 Title: O Word of God Incarnate
 Author: Words: William Walsham How; Music: Neuvermehrtes Meiningisches Gesangbuch, Arr. by Felix Mendelssohn
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 274
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

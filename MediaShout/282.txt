@@ -1,7 +1,7 @@
 Title: I Hear Thy Welcome Voice
 Author: Words: Lewis Hartsough; Music: Lewis Hartsough
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 282
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 

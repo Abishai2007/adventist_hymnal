@@ -1,7 +1,7 @@
 Title: The Day Thou Gavest
 Author: Words: John Ellerton; Music: Clement C. Scholefield
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 56
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

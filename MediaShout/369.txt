@@ -1,7 +1,7 @@
 Title: Bringing in the Sheaves
 Author: Words: Knowles Shaw; Music: George A. Minor
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 369
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

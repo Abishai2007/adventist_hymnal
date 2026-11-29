@@ -1,7 +1,7 @@
 Title: O Sing, My Soul, Your Maker’s Praise
 Author: Words: Julius Krohn; Music: Traditional Finnish melody
 Copyright: Projection Not Permitted
-CCLI:
+CCLI: 0
 Hymnal: Hymn 37
 PlayOrder: Verse 1,Verse 2,Verse 3
 

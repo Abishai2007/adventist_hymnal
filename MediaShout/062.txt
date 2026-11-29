@@ -1,7 +1,7 @@
 Title: How Lovely Is Thy Dwelling Place
 Author: Words: Psalm 84, Scottish Psalter; Music: American Negro Spiritual, Arr. by Harry T. Burleigh
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 62
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 

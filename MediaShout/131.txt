@@ -1,7 +1,7 @@
 Title: Lo, How a Rose E’er Blooming
 Author: Words: 15th century, Tr. by Theodore Baker; Music: 15th century, Arr. by Michael Praetorius
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 131
 PlayOrder: Verse 1,Verse 2
 

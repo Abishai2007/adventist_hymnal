@@ -1,7 +1,7 @@
 Title: Wholly Thine
 Author: Words: F. E. Belden; Music: F. E. Belden
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 308
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

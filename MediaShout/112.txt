@@ -1,7 +1,7 @@
 Title: Let Us With a Gladsome Mind
 Author: Words: Psalm 136, John Milton; Music: John Antes, Arr. by John B. Wilkes
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 112
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

@@ -1,7 +1,7 @@
 Title: Ride On in Majesty
 Author: Words: Henry H. Milman; Music: Walter K. Stanton
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 160
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

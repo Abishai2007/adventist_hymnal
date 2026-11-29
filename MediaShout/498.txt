@@ -1,7 +1,7 @@
 Title: Still, Still With Thee
 Author: Words: Harriet Beecher Stowe; Music: Arr. from Felix Mendelssohn
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 498
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

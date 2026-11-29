@@ -1,7 +1,7 @@
 Title: In a Little While We’re Going Home
 Author: Words: Eliza E. Hewitt; Music: Eliza E. Hewitt
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 626
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 

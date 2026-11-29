@@ -1,7 +1,7 @@
 Title: There Is a Green Hill Far Away
 Author: Words: Cecil Frances Alexander; Music: William Horsley
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 164
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 

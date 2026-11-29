@@ -1,7 +1,7 @@
 Title: O, When Shall I See Jesus
 Author: Words: John Leland; Music: From The Sacred Harp, Arr. by Melvin West
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 448
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

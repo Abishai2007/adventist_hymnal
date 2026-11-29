@@ -1,7 +1,7 @@
 Title: Built on the Rock
 Author: Words: Nikolai F. S. Grundvig, Tr. by Carl Doving adapt.; Music: Ludvig M. Lindeman
 Copyright: Projection Not Permitted
-CCLI:
+CCLI: 0
 Hymnal: Hymn 347
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 

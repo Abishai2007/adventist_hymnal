@@ -1,7 +1,7 @@
 Title: To the Name That Brings Salvation
 Author: Words: Late 15th century, Tr. by John Mason Neale and Robert F. Neill; Music: Johann Christoph Bach
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 646
 PlayOrder: Verse 1,Verse 2,Verse 3
 

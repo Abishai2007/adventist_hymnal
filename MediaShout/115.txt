@@ -1,7 +1,7 @@
 Title: O Come, O Come, Immanuel
 Author: Words: From the Latin, 9th century, Stanza 1 tr. by John M. Neale, Stanzas 2, 3 tr. by Henry S. Coffin; Music: French Processional, 15th century
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 115
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

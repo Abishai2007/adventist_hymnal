@@ -1,7 +1,7 @@
 Title: God Be in My Head
 Author: Words: Sarum Primer; Music: H. Walford Davies
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 678
 PlayOrder: Verse 1
 

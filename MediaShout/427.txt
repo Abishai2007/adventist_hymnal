@@ -1,7 +1,7 @@
 Title: No Night There
 Author: Words: John R. Clements; Music: H. P. Danks
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 427
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 

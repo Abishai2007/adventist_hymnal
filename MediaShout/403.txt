@@ -1,7 +1,7 @@
 Title: Let Us Break Bread Together
 Author: Words: American Negro Spiritual; Music: American Negro Spiritual
 Copyright: Projection Not Permitted
-CCLI:
+CCLI: 0
 Hymnal: Hymn 403
 PlayOrder: Verse 1,Verse 2,Verse 3
 

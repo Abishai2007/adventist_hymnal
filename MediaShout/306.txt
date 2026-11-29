@@ -1,7 +1,7 @@
 Title: Draw Me Nearer
 Author: Words: Fanny J. Crosby; Music: William H. Doane
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 306
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

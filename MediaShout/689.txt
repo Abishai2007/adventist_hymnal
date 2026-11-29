@@ -1,7 +1,7 @@
 Title: Day by Day, Dear Lord
 Author: Words: Richard of Chichester; Music: Harold W. Friedell
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 689
 PlayOrder: Verse 1
 

@@ -1,7 +1,7 @@
 Title: Hark! ’Tis the Shepherd’s Voice I Hear
 Author: Words: Alexcenah Thomas, 19th century; Music: W. A. Ogden
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 361
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

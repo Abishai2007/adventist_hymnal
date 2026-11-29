@@ -1,7 +1,7 @@
 Title: The Homeland
 Author: Words: Hugh R. Haweis; Music: George C. Stebbins
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 436
 PlayOrder: Verse 1,Verse 2,Verse 3
 

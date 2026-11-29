@@ -1,7 +1,7 @@
 Title: Now Thank We All Our God
 Author: Words: Martin Rinkart, Tr. Catherine Winkworth; Music: Johann Crüger
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 559
 PlayOrder: Verse 1,Verse 2,Verse 3
 

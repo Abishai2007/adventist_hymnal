@@ -1,7 +1,7 @@
 Title: Sweet Hour of Prayer
 Author: Words: William W. Walford; Music: William B. Bradbury
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 478
 PlayOrder: Verse 1,Verse 2,Verse 3
 

@@ -1,7 +1,7 @@
 Title: Hark, the Vesper Hymn Is Stealing
 Author: Words: Thomas Moore; Music: Russian Air, Adapt. by Max V. Exner, Accomp. by Melvin West
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 58
 PlayOrder: Verse 1,Verse 2
 

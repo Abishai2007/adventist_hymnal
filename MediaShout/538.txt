@@ -1,7 +1,7 @@
 Title: Guide Me, O Thou Great Jehovah
 Author: Words: William Williams; Music: John Hughes
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 538
 PlayOrder: Verse 1,Verse 2,Verse 3
 

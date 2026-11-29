@@ -1,7 +1,7 @@
 Title: There’ll Be No Sorrow There
 Author: Words: Frederick D. Huntington; Music: E. W. Dunbar
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 443
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

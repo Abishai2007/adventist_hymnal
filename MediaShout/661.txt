@@ -1,7 +1,7 @@
 Title: Holy, Holy, Holy
 Author: Words: John Philipp Neumann, Tr. by Charles H. Davis; Music: Franz Schubert
 Copyright: Projection Not Permitted
-CCLI:
+CCLI: 0
 Hymnal: Hymn 661
 PlayOrder: Verse 1,Verse 2
 

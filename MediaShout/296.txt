@@ -1,7 +1,7 @@
 Title: Lord, I’m Coming Home
 Author: Words: William J. Kirkpatrick; Music: William J. Kirkpatrick
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 296
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus,Verse 5,Chorus
 

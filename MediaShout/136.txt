@@ -1,7 +1,7 @@
 Title: Good Christians, Now Rejoice
 Author: Words: Tr. by John M. Neale; Music: 14th century melody, Arr. by C. Winfred Douglas
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 136
 PlayOrder: Verse 1,Verse 2,Verse 3
 

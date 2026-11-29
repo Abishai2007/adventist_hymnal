@@ -1,7 +1,7 @@
 Title: Sevenfold Amen
 Author: Music: John Stainer
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 664
 PlayOrder: Verse 1
 

@@ -1,7 +1,7 @@
 Title: Jacob’s Ladder
 Author: Words: American Negro Spiritual; Music: Arr. by Melvin West
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 627
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

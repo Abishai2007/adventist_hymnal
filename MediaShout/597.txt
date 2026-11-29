@@ -1,7 +1,7 @@
 Title: Ye Servants of the Lord
 Author: Words: Philip Doddridge; Music: Kenneth G. Finlay
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 597
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

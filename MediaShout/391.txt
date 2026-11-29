@@ -1,7 +1,7 @@
 Title: Welcome, Welcome, Day of Rest
 Author: Words: Anon.; Music: Arr. from Ignace Pleyel
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 391
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

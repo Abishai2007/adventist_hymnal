@@ -1,7 +1,7 @@
 Title: The Lord’s My Shepherd
 Author: Words: Psalm 23, Scottish Psalter; Music: J. L. Macbeth Bain adapt.
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 546
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 

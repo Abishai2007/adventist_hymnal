@@ -1,7 +1,7 @@
 Title: God Be in My Head
 Author: Words: Sarum Primer; Music: Lorayne Coombs
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 679
 PlayOrder: Verse 1
 

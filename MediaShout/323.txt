@@ -1,7 +1,7 @@
 Title: O for a Heart to Praise My God!
 Author: Words: Charles Wesley; Music: John B. Dykes
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 323
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

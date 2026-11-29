@@ -1,7 +1,7 @@
 Title: Let All the World in Every Corner Sing
 Author: Words: George Herbert; Music: Basil Harwood
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 9
 PlayOrder: Verse 1,Verse 2
 

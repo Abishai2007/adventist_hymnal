@@ -1,7 +1,7 @@
 Title: O Happy Band of Pilgrims
 Author: Words: From Joseph the Hymnographer, c. 840, Tr. by John M. Neale; Music: Arr. from Melchior Vulpius
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 629
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 

@@ -1,7 +1,7 @@
 Title: O Jesus, I Have Promised
 Author: Words: John E. Bode; Music: Arthur H. Mann
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 331
 PlayOrder: Verse 1,Verse 2,Verse 3
 

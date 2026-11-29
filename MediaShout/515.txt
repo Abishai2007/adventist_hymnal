@@ -1,7 +1,7 @@
 Title: The Lord Is My Light
 Author: Words: James Nicholson; Music: Dr. J. W. Bischoff
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 515
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 

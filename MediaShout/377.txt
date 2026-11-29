@@ -1,7 +1,7 @@
 Title: Go Forth, Go Forth With Christ
 Author: Words: G. B. Timms, alt.; Music: John Darwall
 Copyright: Projection Not Permitted
-CCLI:
+CCLI: 0
 Hymnal: Hymn 377
 PlayOrder: Verse 1,Verse 2,Verse 3
 

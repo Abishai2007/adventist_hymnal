@@ -1,7 +1,7 @@
 Title: Safely Through Another Week
 Author: Words: John Newton, alt.; Music: Lowell Mason
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 384
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

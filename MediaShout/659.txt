@@ -1,7 +1,7 @@
 Title: May the Grace of Christ Our Saviour
 Author: Words: John Newton; Music: Psalmodia Sacra, Gotha, Adapt. by Henry J. Gauntlett
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 659
 PlayOrder: Verse 1,Verse 2
 

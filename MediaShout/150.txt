@@ -1,7 +1,7 @@
 Title: Who Is He in Yonder Stall?
 Author: Words: Benjamin R. Hanby; Music: German carol melody, 14th cent.
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 150
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus,Verse 5,Chorus,Verse 6,Chorus,Verse 7,Chorus
 

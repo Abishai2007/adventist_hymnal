@@ -1,7 +1,7 @@
 Title: Face to Face
 Author: Words: Mrs. Frank A. Breck; Music: Grant Colfax Tullar
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 206
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 

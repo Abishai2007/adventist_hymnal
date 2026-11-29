@@ -1,7 +1,7 @@
 Title: Come, You Faithful
 Author: Words: John of Damascus, 8th century, Tr. by John M. Neale alt.; Music: Leisentritt’s Gesangbuch
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 170
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 

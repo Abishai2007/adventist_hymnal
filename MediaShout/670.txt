@@ -1,7 +1,7 @@
 Title: We Give Thee But Thine Own
 Author: Words: William Walsham How; Music: Mason and Webb’s Cantica Laudis, Boston
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 670
 PlayOrder: Verse 1
 

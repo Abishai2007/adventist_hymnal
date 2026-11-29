@@ -1,7 +1,7 @@
 Title: There’s a Wideness
 Author: Words: Frederick W. Faber; Music: Lizzie S. Tourjee
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 114
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 

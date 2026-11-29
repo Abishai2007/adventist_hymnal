@@ -1,7 +1,7 @@
 Title: Almighty Father
 Author: Music: Arr. from Felix Mendelssohn
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 693
 PlayOrder: Verse 1
 

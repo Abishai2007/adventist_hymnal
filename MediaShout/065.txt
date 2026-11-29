@@ -1,7 +1,7 @@
 Title: God Be With You
 Author: Words: Jeremiah E. Rankin; Music: William G. Tomer
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 65
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 

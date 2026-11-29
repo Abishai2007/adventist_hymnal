@@ -1,7 +1,7 @@
 Title: Bless Thou the Gifts
 Author: Words: Samuel Longfellow; Music: Arr. from Robert A. Schumann
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 686
 PlayOrder: Verse 1
 

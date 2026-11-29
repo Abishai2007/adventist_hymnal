@@ -1,7 +1,7 @@
 Title: Holy, Holy, Is What the Angels Sing
 Author: Words: Johnson Oatman, Jr.; Music: John R. Sweney
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 425
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 

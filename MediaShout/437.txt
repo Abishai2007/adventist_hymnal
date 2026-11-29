@@ -1,7 +1,7 @@
 Title: I’m Going Home
 Author: Words: William Hunter; Music: William Miller, 19th century, Arr. by William McDonald
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 437
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 

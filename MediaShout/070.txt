@@ -1,7 +1,7 @@
 Title: Praise Ye the Father
 Author: Words: Elizabeth Rundle Charles; Music: Friedrich F. Flemming
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 70
 PlayOrder: Verse 1,Verse 2,Verse 3
 

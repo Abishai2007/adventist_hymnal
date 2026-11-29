@@ -1,7 +1,7 @@
 Title: For Thee, O Dear, Dear Country
 Author: Words: Rev. 21, Bernard of Cluny, Tr. by John Mason Neale alt.; Music: T. Tertius Noble
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 424
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 

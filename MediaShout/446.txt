@@ -1,7 +1,7 @@
 Title: Lo, What a Glorious Sight Appears
 Author: Words: Isaac Watts; Music: Attr. to Abraham D. Merrill
 Copyright: Public Domain
-CCLI:
+CCLI: 0
 Hymnal: Hymn 446
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 
