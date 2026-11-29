@@ -6,33 +6,49 @@ Hymnal: Hymn 85
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-Eternal Father, strong to save,
-Whose arm hath bound the restless wave,
+Eternal Father,
+strong to save,
+Whose arm hath bound
+the restless wave,
 Who bid’st the mighty ocean deep
 Its own appointed limits keep;
+
 Oh, hear us when we cry to Thee
-For those in peril on the sea.
+For those in peril
+on the sea.
 
 {Verse 2}
-O Christ, whose voice the waters heard,
-And hushed their raging at Thy word,
+O Christ, whose voice
+the waters heard,
+And hushed their raging
+at Thy word,
 Who walkedst on the foaming deep,
 And calm amidst its rage didst sleep;
+
 Oh, hear us when we cry to Thee
-For those in peril on the sea.
+For those in peril
+on the sea.
 
 {Verse 3}
-O Holy Spirit, who didst brood
-Upon the waters dark and rude,
+O Holy Spirit,
+who didst brood
+Upon the waters
+dark and rude,
 And bid their angry tumult cease,
 And give, for wild confusion, peace:⁠
+
 Oh, hear us when we cry to Thee
-For those in peril on the sea.
+For those in peril
+on the sea.
 
 {Verse 4}
-O Trinity of love and power,
-All trav’lers shield in danger’s hour;
+O Trinity
+of love and power,
+All trav’lers shield
+in danger’s hour;
 From rock and tempest, fire and foe,
 Protect them wheresoe’er they go;
+
 Thus evermore shall rise to Thee
-Glad hymns of praise from land and sea.
+Glad hymns of praise
+from land and sea.

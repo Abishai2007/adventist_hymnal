@@ -6,19 +6,25 @@ Hymnal: Hymn 541
 PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
-Lord, speak to me, that I may speak
+Lord, speak to me,
+that I may speak
 In living echoes of Thy tone;
-As Thou hast sought, so let me seek
+As Thou hast sought,
+so let me seek
 Thy erring children lost and lone.
 
 {Verse 2}
-O lead me, Lord, that I may lead
+O lead me, Lord,
+that I may lead
 The wandering and the wavering feet;
-O feed me, Lord, that I may feed
+O feed me, Lord,
+that I may feed
 Thy hungering ones with manna sweet.
 
 {Verse 3}
-O strengthen me, that while I stand
-Firm on the Rock, and strong in Thee,
+O strengthen me,
+that while I stand
+Firm on the Rock,
+and strong in Thee,
 I may stretch out a loving hand
 To wrestlers with the troubled sea.

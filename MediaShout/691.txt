@@ -6,7 +6,9 @@ Hymnal: Hymn 691
 PlayOrder: Verse 1
 
 {Verse 1}
-Lead me, Lord, lead me in Thy righteousness;
+Lead me, Lord,
+lead me in Thy righteousness;
 Make Thy way plain before my face.
-For it is Thou, Lord, Thou, Lord, only
+For it is Thou, Lord,
+Thou, Lord, only
 That makest me dwell in safety.

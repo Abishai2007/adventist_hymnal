@@ -6,7 +6,8 @@ Hymnal: Hymn 99
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 
 {Verse 1}
-Be not dismayed whate’er betide,
+Be not dismayed
+whate’er betide,
 God will take care of you;
 Beneath His wings of love abide,
 God will take care of you.
@@ -18,19 +19,22 @@ He will take care of you,
 God will take care of you.
 
 {Verse 2}
-Through days of toil when your heart doth fail,
+Through days of toil
+when your heart doth fail,
 God will take care of you;
 When dangers fierce your path assail,
 God will take care of you.
 
 {Verse 3}
-All you may need He will provide,
+All you may need
+He will provide,
 God will take care of you;
 Nothing you ask will be denied,
 God will take care of you.
 
 {Verse 4}
-No matter what may be the test,
+No matter what
+may be the test,
 God will take care of you;
 Lean, weary one, upon His breast,
 God will take care of you.

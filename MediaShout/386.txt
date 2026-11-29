@@ -8,7 +8,8 @@ PlayOrder: Verse 1,Verse 2,Verse 3
 {Verse 1}
 The sacred anthem slowly rang
 Across the fields of praise,
-When earth’s first Sabbath made complete
+When earth’s first Sabbath
+made complete
 All creatures and all days.
 
 Walking with God, there,

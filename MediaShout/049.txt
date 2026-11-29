@@ -9,7 +9,8 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 Saviour, breathe an evening blessing,
 Ere repose our spirits seal;
 Sin and want we come confessing;
-Thou canst save, and Thou canst heal.
+Thou canst save,
+and Thou canst heal.
 
 {Verse 2}
 Though the night be dark and dreary,
@@ -24,7 +25,8 @@ Angel guards from Thee surround us,
 We are safe if Thou art nigh.
 
 {Verse 4}
-Should swift death this night o’ertake us,
+Should swift death
+this night o’ertake us,
 And our couch become our tomb,
 May the morn of glory wake us,
 Clad in light and deathless bloom.

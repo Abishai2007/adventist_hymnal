@@ -6,7 +6,8 @@ Hymnal: Hymn 506
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-A mighty fortress is our God,
+A mighty fortress
+is our God,
 A bulwark never failing;
 Our helper He, amid the flood
 Of mortal ills prevailing.
@@ -30,7 +31,8 @@ From age to age the same,
 And He must win the battle.
 
 {Verse 3}
-And though this world, with devils filled,
+And though this world,
+with devils filled,
 Should threaten to undo us,
 We will not fear, for God hath willed
 His truth to triumph through us.
@@ -42,7 +44,8 @@ For lo! his doom is sure,
 One little word shall fell him.
 
 {Verse 4}
-That word above all earthly powers,
+That word above
+all earthly powers,
 No thanks to them, abideth;
 The Spirit and the gifts are ours
 Through Him who with us sideth;

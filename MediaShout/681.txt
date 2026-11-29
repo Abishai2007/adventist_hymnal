@@ -8,5 +8,6 @@ PlayOrder: Verse 1
 {Verse 1}
 This is the day the Lord hath made;
 He calls the hours His own.
-Let heav’n rejoice, let earth be glad,
+Let heav’n rejoice,
+let earth be glad,
 And praise surround the throne.

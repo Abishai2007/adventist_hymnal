@@ -6,9 +6,12 @@ Hymnal: Hymn 128
 PlayOrder: Verse 1,Verse 2
 
 {Verse 1}
-Break forth, O beauteous heavenly light,
+Break forth,
+O beauteous heavenly light,
 And usher in the morning;
-Ye shepherds, shrink not with affright,
+
+Ye shepherds,
+shrink not with affright,
 But hear the angel’s warning.
 
 This Child, now weak in infancy,
@@ -17,9 +20,12 @@ The power of Satan breaking,
 Our peace eternal making.
 
 {Verse 2}
-Break forth, O beauteous heavenly light,
+Break forth,
+O beauteous heavenly light,
 To herald our salvation;
-He stoops to earth—the God of might,
+
+He stoops to earth—
+the God of might,
 Our hope and expectation.
 
 He comes in human flesh to dwell,

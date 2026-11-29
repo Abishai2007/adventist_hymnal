@@ -6,7 +6,12 @@ Hymnal: Hymn 695
 PlayOrder: Verse 1
 
 {Verse 1}
-Praise God from whom all blessings flow;
-Praise Him all creatures here below;
-Praise Him above, ye heavenly host;
-Praise Father, Son, and Holy Ghost.
+Praise God
+from whom all blessings flow;
+Praise Him
+all creatures here below;
+
+Praise Him above,
+ye heavenly host;
+Praise Father, Son,
+and Holy Ghost.

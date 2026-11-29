@@ -9,11 +9,13 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 Now let us from this table rise
 Renewed in body, mind, and soul;
 With Christ we die and live again,
-His selfless love has made us whole.
+His selfless love
+has made us whole.
 
 {Verse 2}
 With minds alert, upheld by grace,
-To spread the word in speech and deed,
+To spread the word
+in speech and deed,
 We follow in the steps of Christ,
 At one with all in hope and need.
 

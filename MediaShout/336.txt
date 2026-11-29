@@ -8,23 +8,27 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5,Verse 6
 {Verse 1}
 There is a fountain filled with blood,
 Drawn from Immanuel’s veins;
-And sinners plunged beneath that flood,
+And sinners plunged
+beneath that flood,
 Lose all their guilty stains,
 
 Lose all their guilty stains,
 Lose all their guilty stains;
-And sinners plunged beneath that flood,
+And sinners plunged
+beneath that flood,
 Lose all their guilty stains.
 
 {Verse 2}
 The dying thief rejoiced to see
 That fountain in his day;
-And there may I, though vile as he,
+And there may I,
+though vile as he,
 Wash all my sins away,
 
 Wash all my sins away,
 Wash all my sins away;
-And there may I, though vile as he,
+And there may I,
+though vile as he,
 Wash all my sins away.
 
 {Verse 3}
@@ -41,12 +45,14 @@ Are saved, to sin no more.
 {Verse 4}
 E’er since by faith I saw the stream
 Thy flowing wounds supply,
-Redeeming love has been my theme,
+Redeeming love
+has been my theme,
 And shall be till I die,
 
 And shall be till I die,
 And shall be till I die;
-Redeeming love has been my theme,
+Redeeming love
+has been my theme,
 And shall be till I die.
 
 {Verse 5}
@@ -63,10 +69,12 @@ A golden harp for me!
 {Verse 6}
 There in a nobler, sweeter song,
 I’ll sing Thy power to save,
-When this poor lisping, stammering tongue
+When this poor lisping,
+stammering tongue
 Is ransomed from the grave,
 
 Is ransomed from the grave,
 Is ransomed from the grave;
-When this poor lisping, stammering tongue
+When this poor lisping,
+stammering tongue
 Is ransomed from the grave.

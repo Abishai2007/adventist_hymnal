@@ -6,9 +6,13 @@ Hymnal: Hymn 208
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 
 {Verse 1}
-There’ll be no dark valley when Jesus comes,
-There’ll be no dark valley when Jesus comes;
-There’ll be no dark valley when Jesus comes
+There’ll be no dark valley
+when Jesus comes,
+There’ll be no dark valley
+when Jesus comes;
+
+There’ll be no dark valley
+when Jesus comes
 To gather His loved ones home.
 
 {Chorus}
@@ -16,17 +20,27 @@ To gather His loved ones home,
 (safe home,)
 To gather His loved ones home;
 (safe home;)
-There’ll be no dark valley when Jesus comes
+
+There’ll be no dark valley
+when Jesus comes
 To gather His loved ones home.
 
 {Verse 2}
-There’ll be no more sorrow when Jesus comes,
-There’ll be no more sorrow when Jesus comes;
-But a glorious morrow when Jesus comes
+There’ll be no more sorrow
+when Jesus comes,
+There’ll be no more sorrow
+when Jesus comes;
+
+But a glorious morrow
+when Jesus comes
 To gather His loved ones home.
 
 {Verse 3}
-There’ll be songs of greeting when Jesus comes,
-There’ll be songs of greeting when Jesus comes;
-And a joyful meeting when Jesus comes
+There’ll be songs of greeting
+when Jesus comes,
+There’ll be songs of greeting
+when Jesus comes;
+
+And a joyful meeting
+when Jesus comes
 To gather His loved ones home.

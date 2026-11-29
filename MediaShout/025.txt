@@ -6,7 +6,8 @@ Hymnal: Hymn 25
 PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
-Praise the Lord, His glories show,
+Praise the Lord,
+His glories show,
 Alleluia!
 Saints within His courts below,
 Alleluia!
@@ -17,7 +18,8 @@ All that see and share His love.
 Alleluia!
 
 {Verse 2}
-Earth to heaven and heaven to earth,
+Earth to heaven
+and heaven to earth,
 Alleluia!
 Tell His wonders, sing His worth,
 Alleluia!
@@ -28,7 +30,8 @@ Praise Him, praise Him evermore!
 Alleluia!
 
 {Verse 3}
-Praise the Lord, His mercies trace,
+Praise the Lord,
+His mercies trace,
 Alleluia!
 Praise His providence and grace,
 Alleluia!

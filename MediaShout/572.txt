@@ -8,7 +8,8 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 {Verse 1}
 Give of your best to the Master,
 Give of the strength of your youth;
-Throw your soul’s fresh, glowing ardour
+Throw your soul’s fresh,
+glowing ardour
 Into the battle for truth.
 
 Jesus has set the example—

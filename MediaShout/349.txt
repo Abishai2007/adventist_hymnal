@@ -6,23 +6,39 @@ Hymnal: Hymn 349
 PlayOrder: Chorus,Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 
 {Chorus}
-God is love, and where true love is
+God is love,
+and where true love is
 God Himself is there.
 
 {Verse 1}
-Here in Christ we gather, love of Christ our calling.
-Christ, our love, is with us, gladness be His greeting.
-Let us fear Him, yes, and love Him, God eternal.
-Loving Him, let each love Christ in all his brethren.
+Here in Christ we gather,
+love of Christ our calling.
+Christ, our love, is with us,
+gladness be His greeting.
+
+Let us fear Him, yes,
+and love Him, God eternal.
+Loving Him, let each
+love Christ in all his brethren.
 
 {Verse 2}
-When we Christians gather, members of one body,
-Let there be in us no discord but one spirit.
-Banished now be anger, strife, and every quarrel.
-Christ, our God, be always present here among us.
+When we Christians gather,
+members of one body,
+Let there be in us
+no discord but one spirit.
+
+Banished now be anger,
+strife, and every quarrel.
+Christ, our God,
+be always present here among us.
 
 {Verse 3}
-Grant us love’s fulfilment, joy with all the blessed,
-When we see Your face, O Saviour, in its glory.
-Shine on us, O purest Light of all creation,
-Be our bliss while endless ages sing Your praises.
+Grant us love’s fulfilment,
+joy with all the blessed,
+When we see Your face,
+O Saviour, in its glory.
+
+Shine on us,
+O purest Light of all creation,
+Be our bliss while endless ages
+sing Your praises.

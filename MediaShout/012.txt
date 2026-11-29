@@ -8,7 +8,8 @@ PlayOrder: Verse 1,Verse 2,Verse 3
 {Verse 1}
 Joyful, joyful, we adore Thee,
 God of glory, Lord of love;
-Hearts unfold like flow’rs before Thee,
+Hearts unfold
+like flow’rs before Thee,
 Hail Thee as the sun above.
 
 Melt the clouds of sin and sadness,
@@ -17,12 +18,14 @@ Giver of immortal gladness,
 Fill us with the light of day!
 
 {Verse 2}
-All Thy works with joy surround Thee,
+All Thy works
+with joy surround Thee,
 Earth and heav’n reflect Thy rays,
 Stars and angels sing around Thee,
 Centre of unbroken praise;
 
-Field and forest, vale and mountain,
+Field and forest,
+vale and mountain,
 Bloss’ming meadow, flashing sea,
 Chanting bird and flowing fountain
 Call us to rejoice in Thee.
@@ -33,7 +36,8 @@ Ever blessing, ever blest,
 Wellspring of the joy of living,
 Ocean-depth of happy rest!
 
-Thou the Father, Christ our Brother—
+Thou the Father,
+Christ our Brother—
 All who live in love are Thine:⁠
 Teach us how to love each other,
 Lift us to the joy divine.

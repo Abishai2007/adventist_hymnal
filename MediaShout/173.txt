@@ -6,7 +6,8 @@ Hymnal: Hymn 173
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-Good Christian friends, rejoice and sing!
+Good Christian friends,
+rejoice and sing!
 Now is the triumph of our King!
 To all the world glad news we bring:⁠
 Alleluia! Alleluia! Alleluia!

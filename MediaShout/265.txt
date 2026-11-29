@@ -8,7 +8,8 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 {Verse 1}
 Breathe on me, Breath of God,
 Fill me with life anew,
-That I may love what Thou dost love,
+That I may love
+what Thou dost love,
 And do what Thou wouldst do.
 
 {Verse 2}

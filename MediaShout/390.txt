@@ -8,13 +8,15 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 {Verse 1}
 We love Thy Sabbath, Lord,
 And worship at Thy will;
-Oh may these hours sweet peace afford
+Oh may these hours
+sweet peace afford
 And deeper faith instil.
 
 {Verse 2}
 Thine angels sang for joy
 Creation’s work to see;
-We too, this day, would raise our hearts
+We too, this day,
+would raise our hearts
 In grateful praise to Thee.
 
 {Verse 3}

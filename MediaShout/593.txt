@@ -6,34 +6,58 @@ Hymnal: Hymn 593
 PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
-In times like these you need a Saviour,
-In times like these you need an anchor;
-Be very sure, be very sure
-Your anchor holds and grips the solid Rock!
+In times like these
+you need a Saviour,
+In times like these
+you need an anchor;
 
-This Rock is Jesus, Yes, He’s the One;
-This Rock is Jesus, The only One!
 Be very sure, be very sure
-Your anchor holds and grips the solid Rock!
+Your anchor holds
+and grips the solid Rock!
+
+This Rock is Jesus,
+Yes, He’s the One;
+This Rock is Jesus,
+The only One!
+
+Be very sure, be very sure
+Your anchor holds
+and grips the solid Rock!
 
 {Verse 2}
-In times like these you need the Bible,
-In times like these O be not idle;
-Be very sure, be very sure
-Your anchor holds and grips the solid Rock!
+In times like these
+you need the Bible,
+In times like these
+O be not idle;
 
-This Rock is Jesus, Yes, He’s the One;
-This Rock is Jesus, The only One!
 Be very sure, be very sure
-Your anchor holds and grips the solid Rock!
+Your anchor holds
+and grips the solid Rock!
+
+This Rock is Jesus,
+Yes, He’s the One;
+This Rock is Jesus,
+The only One!
+
+Be very sure, be very sure
+Your anchor holds
+and grips the solid Rock!
 
 {Verse 3}
-In times like these I have a Saviour,
-In times like these I have an anchor;
-I’m very sure, I’m very sure
-My anchor holds and grips the solid Rock!
+In times like these
+I have a Saviour,
+In times like these
+I have an anchor;
 
-This Rock is Jesus, Yes, He’s the One;
-This Rock is Jesus, The only One!
 I’m very sure, I’m very sure
-My anchor holds and grips the solid Rock!
+My anchor holds
+and grips the solid Rock!
+
+This Rock is Jesus,
+Yes, He’s the One;
+This Rock is Jesus,
+The only One!
+
+I’m very sure, I’m very sure
+My anchor holds
+and grips the solid Rock!

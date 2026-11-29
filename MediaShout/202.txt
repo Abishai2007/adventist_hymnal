@@ -8,7 +8,8 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 {Verse 1}
 Tell it to every kindred and nation,
 Tell it far and near;
-Earth’s darkest night will fade with the dawning,
+Earth’s darkest night
+will fade with the dawning,
 Jesus will soon appear.
 
 {Chorus}
@@ -24,7 +25,9 @@ Signs in the heavens, unerring omens,
 Herald the glorious day.
 
 {Verse 3}
-Children of God look up with rejoicing;
+Children of God
+look up with rejoicing;
 Shout and sing His praise;
-Blessed are they who, waiting and watching,
+Blessed are they who,
+waiting and watching,
 Look for the dawning rays.

@@ -8,7 +8,8 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus,Verse 5,C
 {Verse 1}
 Watch, ye saints, with eyelids waking;
 Lo! the powers of heaven are shaking;
-Keep your lamps all trimmed and burning,
+Keep your lamps
+all trimmed and burning,
 Ready for your Lord’s returning.
 
 {Chorus}
@@ -20,7 +21,8 @@ Lo! He comes, yes, Jesus comes.
 {Verse 2}
 Lo! the promise of your Saviour,
 Pardoned sin and purchased favour,
-Blood-washed robes and crowns of glory;
+Blood-washed robes
+and crowns of glory;
 Haste to tell redemption’s story.
 
 {Verse 3}
@@ -30,13 +32,15 @@ Tell, O tell of grace abounding,
 While the seventh trump is sounding.
 
 {Verse 4}
-Nations wane, though proud and stately;
+Nations wane,
+though proud and stately;
 Christ His kingdom hasteneth greatly;
 Earth her latest pangs is summing;
 Shout, ye saints, your Lord is coming.
 
 {Verse 5}
-Sinners, come, while Christ is pleading;
+Sinners, come,
+while Christ is pleading;
 Now for you He’s interceding;
 Haste, ere grace and time diminished
 Shall proclaim the mystery finished.

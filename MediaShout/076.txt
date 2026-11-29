@@ -9,15 +9,15 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 O Love that wilt not let me go,
 I rest my weary soul in Thee;
 I give Thee back the life I owe,
-That in Thine ocean depths
-its flow May richer, fuller be.
+That in Thine ocean depths its flow
+May richer, fuller be.
 
 {Verse 2}
 O Light that followest all my way,
 I yield my flickering torch to Thee;
 My heart restores its borrowed ray,
-That in Thy sunshine’s blaze
-its day May brighter, fairer be.
+That in Thy sunshine’s blaze its day
+May brighter, fairer be.
 
 {Verse 3}
 O Joy that seekest me through pain,
@@ -30,5 +30,5 @@ That morn shall tearless be.
 O Cross that liftest up my head,
 I dare not ask to fly from Thee;
 I lay in dust life’s glory dead,
-And from the ground there blossoms
-red Life that shall endless be.
+And from the ground there blossoms red
+Life that shall endless be.

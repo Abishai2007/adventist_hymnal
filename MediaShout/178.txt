@@ -8,7 +8,8 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 {Verse 1}
 Once our blessed Christ of beauty
 Was veiled off from human view;
-But through suffering, death, and sorrow
+But through suffering,
+death, and sorrow
 He has rent the veil in two.
 
 {Chorus}

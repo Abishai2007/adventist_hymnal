@@ -9,7 +9,8 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 Ride on! ride on in majesty!
 Hark, all the tribes hosanna cry;
 O Saviour meek, pursue Thy road
-With palms and scattered garments strowed.
+With palms
+and scattered garments strowed.
 
 {Verse 2}
 Ride on! ride on in majesty!

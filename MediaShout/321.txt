@@ -6,25 +6,45 @@ Hymnal: Hymn 321
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-My Jesus, I love Thee, I know Thou art mine;
-For Thee all the follies of sin I resign;
-My gracious Redeemer, my Saviour art Thou;
-If ever I loved Thee, my Jesus, ’tis now.
+My Jesus, I love Thee,
+I know Thou art mine;
+For Thee all the follies
+of sin I resign;
+
+My gracious Redeemer,
+my Saviour art Thou;
+If ever I loved Thee,
+my Jesus, ’tis now.
 
 {Verse 2}
-I love Thee because Thou hast first loved me,
-And purchased my pardon on Calvary’s tree;
-I love Thee for wearing the thorns on Thy brow;
-If ever I loved Thee, my Jesus, ’tis now.
+I love Thee because
+Thou hast first loved me,
+And purchased my pardon
+on Calvary’s tree;
+
+I love Thee for wearing
+the thorns on Thy brow;
+If ever I loved Thee,
+my Jesus, ’tis now.
 
 {Verse 3}
-I’ll love Thee in life, I will love Thee ’til death,
-And praise Thee as long as Thou lendest me breath;
-And say when the death dew lies cold on my brow,
-If ever I loved Thee, my Jesus, ’tis now.
+I’ll love Thee in life,
+I will love Thee ’til death,
+And praise Thee as long
+as Thou lendest me breath;
+
+And say when the death dew
+lies cold on my brow,
+If ever I loved Thee,
+my Jesus, ’tis now.
 
 {Verse 4}
-In mansions of glory and endless delight,
-I’ll ever adore Thee in heaven so bright;
-I’ll sing with the glittering crown on my brow,
-If ever I loved Thee, my Jesus, ’tis now.
+In mansions of glory
+and endless delight,
+I’ll ever adore Thee
+in heaven so bright;
+
+I’ll sing with the glittering
+crown on my brow,
+If ever I loved Thee,
+my Jesus, ’tis now.

@@ -6,7 +6,8 @@ Hymnal: Hymn 165
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-Look, you saints, the sight is glorious,
+Look, you saints,
+the sight is glorious,
 See the Man of sorrows now;
 From the fight returned victorious,
 Every knee to Him shall bow.
@@ -17,7 +18,8 @@ Crowns become the victor’s brow.
 Crowns become the victor’s brow.
 
 {Verse 2}
-Crown the Saviour! angels crown Him!
+Crown the Saviour!
+angels crown Him!
 Rich the trophies Jesus brings;
 On the seat of power enthrone Him
 While the vault of heaven rings.

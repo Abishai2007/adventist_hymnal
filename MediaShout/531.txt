@@ -6,7 +6,8 @@ Hymnal: Hymn 531
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 
 {Verse 1}
-We’ll build on the Rock, the living Rock,
+We’ll build on the Rock,
+the living Rock,
 On Jesus, the Rock of Ages;
 So shall we abide the fearful shock,
 When loud the tempest rages.
@@ -14,17 +15,21 @@ When loud the tempest rages.
 {Chorus}
 We’ll build on the Rock,
 We’ll build on the Rock;
-We’ll build on the Rock, on the solid Rock,
+We’ll build on the Rock,
+on the solid Rock,
 On Christ, the mighty Rock.
 
 {Verse 2}
-Some build on the sinking sands of life,
+Some build on
+the sinking sands of life,
 On visions of earthly treasure;
-Some build on the waves of sin and strife,
+Some build on
+the waves of sin and strife,
 Of fame, and worldly pleasure.
 
 {Verse 3}
 O build on the Rock for ever sure,
 The firm and the true foundation;
-Its hope is the hope which shall endure,
+Its hope is the hope
+which shall endure,
 The hope of our salvation.

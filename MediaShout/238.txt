@@ -8,7 +8,8 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 {Verse 1}
 How sweet the name of Jesus sounds
 In a believer’s ear!
-It soothes his sorrows, heals his wounds,
+It soothes his sorrows,
+heals his wounds,
 And drives away his fear.
 
 {Verse 2}

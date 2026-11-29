@@ -7,7 +7,8 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
 A hymn of glory let us sing;
-New hymns thro’-out the world shall ring
+New hymns thro’-out
+the world shall ring
 Alleluia! Alleluia!
 
 Christ, by a road before untrod,

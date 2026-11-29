@@ -6,25 +6,33 @@ Hymnal: Hymn 426
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 
 {Verse 1}
-I shall see the King Where the angels sing,
-I shall see the King some day, In the better land,
+I shall see the King
+Where the angels sing,
+I shall see the King some day,
+In the better land,
 On the golden strand,
 And with Him shall ever stay.
 
 {Chorus}
-In His glory, I shall see the King,
+In His glory,
+I shall see the King,
 And forever endless praises sing;
-’Twas on Calvary Jesus died for me;
+’Twas on Calvary
+Jesus died for me;
 I shall see the King some day.
 
 {Verse 2}
-In the land of song, In the glory throng,
+In the land of song,
+In the glory throng,
 Where there never comes a night,
-With my Lord once slain I shall ever reign
+With my Lord once slain
+I shall ever reign
 In the glory land of light.
 
 {Verse 3}
-I shall see the King, All my tributes bring,
+I shall see the King,
+All my tributes bring,
 And shall look upon His face;
-Then my song shall be How He ransomed me
+Then my song shall be
+How He ransomed me
 And has kept me by His grace.

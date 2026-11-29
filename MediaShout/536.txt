@@ -6,7 +6,8 @@ Hymnal: Hymn 536
 PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
-God, who stretched the spangled heavens
+God, who stretched
+the spangled heavens
 Infinite in time and place,
 Flung the suns in burning radiance
 Through the silent fields of space:⁠
@@ -33,7 +34,8 @@ May it challenge us anew:⁠
 Children of creative purpose,
 Serving others, honouring You.
 
-May our dreams prove rich with promise;
+May our dreams
+prove rich with promise;
 Each endeavour well begun;
 Great Creator, give us guidance
 Till our goals and Yours are one.

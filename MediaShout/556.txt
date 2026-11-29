@@ -6,7 +6,8 @@ Hymnal: Hymn 556
 PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
-As saints of old their first fruits brought
+As saints of old
+their first fruits brought
 Of orchard, flock, and field
 To God, the giver of all good,
 The source of bounteous yield;
@@ -30,7 +31,8 @@ All life in Christ made new.
 {Verse 3}
 In gratitude and humble trust
 We bring our best today
-To serve Your cause and share Your love
+To serve Your cause
+and share Your love
 With all along life’s way.
 
 O God, who gave Yourself to us

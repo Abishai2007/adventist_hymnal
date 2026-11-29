@@ -6,7 +6,8 @@ Hymnal: Hymn 630
 PlayOrder: Verse 1,Verse 2,Verse 3
 
 {Verse 1}
-Rise, my soul, and stretch thy wings,
+Rise, my soul,
+and stretch thy wings,
 Thy better portion trace;
 Rise from transitory things
 Toward heaven, thy native place:⁠
@@ -28,7 +29,8 @@ Forward tends to His abode
 To rest in His embrace.
 
 {Verse 3}
-Cease, ye pilgrims, cease to mourn;
+Cease, ye pilgrims,
+cease to mourn;
 Press onward to the prize;
 Soon our Saviour will return,
 Triumphant in the skies;

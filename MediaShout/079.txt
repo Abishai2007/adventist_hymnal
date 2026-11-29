@@ -6,13 +6,15 @@ Hymnal: Hymn 79
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4,Verse 5
 
 {Verse 1}
-O love of God, how strong and true!
+O love of God,
+how strong and true!
 Eternal, and yet ever new;
 Uncomprehended and unbought,
 Beyond all knowledge and all thought.
 
 {Verse 2}
-O love of God, how deep and great,
+O love of God,
+how deep and great,
 Far deeper than man’s deepest hate;
 Self-fed, self-kindled like the light,
 Changeless, eternal, infinite.
@@ -21,7 +23,8 @@ Changeless, eternal, infinite.
 We read thee best in Him who came
 To bear for us the cross of shame;
 Sent by the Father from on high,
-Our life to live, our death to die.
+Our life to live,
+our death to die.
 
 {Verse 4}
 We read thy power to bless and save,
@@ -30,7 +33,8 @@ Still more in resurrection light
 We read the fullness of thy might.
 
 {Verse 5}
-O love of God, our shield and stay
+O love of God,
+our shield and stay
 Through all the perils of our way!
 Eternal love, in thee we rest,
 Forever safe, forever blest.

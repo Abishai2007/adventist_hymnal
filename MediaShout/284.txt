@@ -6,29 +6,51 @@ Hymnal: Hymn 284
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 
 {Verse 1}
-I have a Saviour, He’s pleading in glory,
-A dear, loving Saviour, though earth friends be few;
-And now He is watching in tenderness o’er me,
-But oh that my Saviour were your Saviour, too.
+I have a Saviour,
+He’s pleading in glory,
+A dear, loving Saviour,
+though earth friends be few;
+
+And now He is watching
+in tenderness o’er me,
+But oh that my Saviour
+were your Saviour, too.
 
 {Chorus}
-For you I am praying, For you I am praying,
-For you I am praying, I’m praying for you.
+For you I am praying,
+For you I am praying,
+For you I am praying,
+I’m praying for you.
 
 {Verse 2}
-I have a Father; to me He has given
-A hope for eternity, blessed and true;
-And soon He will call me to meet Him in heaven,
-But oh that He’d let me bring you with me, too!
+I have a Father;
+to me He has given
+A hope for eternity,
+blessed and true;
+
+And soon He will call me
+to meet Him in heaven,
+But oh that He’d let me
+bring you with me, too!
 
 {Verse 3}
-I have a robe; ’tis resplendent in whiteness,
-Awaiting in glory my wondering view;
-Oh, when I receive it, all shining in brightness,
-Dear friend, could I see you receiving one, too!
+I have a robe;
+’tis resplendent in whiteness,
+Awaiting in glory
+my wondering view;
+
+Oh, when I receive it,
+all shining in brightness,
+Dear friend, could I see
+you receiving one, too!
 
 {Verse 4}
-When Jesus has found you, tell others the story,
-That my loving Saviour is your Saviour, too;
-Then pray that your Saviour will bring them to glory,
-And prayer will be answered—’twas answered for you!
+When Jesus has found you,
+tell others the story,
+That my loving Saviour
+is your Saviour, too;
+
+Then pray that your Saviour
+will bring them to glory,
+And prayer will be answered—
+’twas answered for you!

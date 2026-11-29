@@ -6,9 +6,11 @@ Hymnal: Hymn 469
 PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 
 {Verse 1}
-What a fellowship, what a joy divine,
+What a fellowship,
+what a joy divine,
 Leaning on the everlasting arms;
-What a blessedness, what a peace is mine,
+What a blessedness,
+what a peace is mine,
 Leaning on the everlasting arms.
 
 {Chorus}
@@ -20,13 +22,17 @@ Leaning, leaning,
 Leaning on the everlasting arms.
 
 {Verse 2}
-O how sweet to walk in this pilgrim way,
+O how sweet to walk
+in this pilgrim way,
 Leaning on the everlasting arms;
-O how bright the path grows from day to day,
+O how bright the path
+grows from day to day,
 Leaning on the everlasting arms.
 
 {Verse 3}
-What have I to dread, what have I to fear,
+What have I to dread,
+what have I to fear,
 Leaning on the everlasting arms?
-I have blessed peace with my Lord so near,
+I have blessed peace
+with my Lord so near,
 Leaning on the everlasting arms.

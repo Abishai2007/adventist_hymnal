@@ -7,7 +7,8 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus
 
 {Verse 1}
 I need the prayers of those I love,
-While trav’ling o’er life’s rugged way,
+While trav’ling
+o’er life’s rugged way,
 That I may true and faithful be,
 And live for Jesus every day.
 

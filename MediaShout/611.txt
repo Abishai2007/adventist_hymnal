@@ -6,7 +6,8 @@ Hymnal: Hymn 611
 PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 
 {Verse 1}
-Awake, my soul! stretch every nerve,
+Awake, my soul!
+stretch every nerve,
 And press with vigour on;
 A heavenly race demands thy zeal,
 And an immortal crown.
@@ -14,7 +15,8 @@ And an immortal crown.
 {Verse 2}
 ’Tis God’s all animating voice
 That calls thee from on high;
-’Tis He whose hand presents the prize
+’Tis He whose hand
+presents the prize
 To thine aspiring eye.
 
 {Verse 3}
@@ -26,5 +28,6 @@ And onward urge thy way.
 {Verse 4}
 Blest Saviour, introduced by Thee,
 Our race have we begun;
-And, crowned with victory, at Thy feet
+And, crowned with victory,
+at Thy feet
 We’ll lay our trophies down.

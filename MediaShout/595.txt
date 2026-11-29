@@ -8,12 +8,15 @@ PlayOrder: Verse 1,Chorus,Verse 2,Chorus,Verse 3,Chorus,Verse 4,Chorus
 {Verse 1}
 Let every lamp be burning bright,
 The darkest hour is nearing;
-The darkest hour of earth’s long night,
+The darkest hour
+of earth’s long night,
 Before the Lord’s appearing.
 
 {Chorus}
-Then trim your lamps, my brethren dear,
-Then trim your lamps with godly fear;
+Then trim your lamps,
+my brethren dear,
+Then trim your lamps
+with godly fear;
 The Master’s coming draweth near,
 Let every lamp be burning.
 
@@ -24,7 +27,8 @@ We’ll rest our living faith upon
 His promise of returning.
 
 {Verse 3}
-His word our lamp, His truth our guide,
+His word our lamp,
+His truth our guide,
 We cannot be mistaken;
 Though dangers rise on every side,
 We shall not be forsaken.

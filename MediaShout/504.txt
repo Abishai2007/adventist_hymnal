@@ -8,7 +8,8 @@ PlayOrder: Verse 1,Verse 2,Verse 3,Verse 4
 {Verse 1}
 Lord Jesus, think on me,
 And purge away my sin;
-From earth-born passions set me free,
+From earth-born passions
+set me free,
 And make me pure within.
 
 {Verse 2}
